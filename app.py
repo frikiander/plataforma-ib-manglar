@@ -275,7 +275,20 @@ def call_openrouter_claude(api_key: str, messages: list, model_name: str = "anth
     }
 
     candidate_models = [model_name]
-    for fallback_m in ["anthropic/claude-sonnet-4.5", "anthropic/claude-3.7-sonnet", "anthropic/claude-sonnet-4"]:
+    if "opus" in model_name.lower():
+        fallback_list = [
+            "anthropic/claude-opus-4.5",
+            "anthropic/claude-opus-4",
+            "anthropic/claude-sonnet-5.5",
+            "anthropic/claude-sonnet-4.5",
+        ]
+    else:
+        fallback_list = [
+            "anthropic/claude-sonnet-4.5",
+            "anthropic/claude-3.7-sonnet",
+            "anthropic/claude-sonnet-4",
+        ]
+    for fallback_m in fallback_list:
         if fallback_m not in candidate_models:
             candidate_models.append(fallback_m)
 
@@ -599,18 +612,27 @@ with st.sidebar:
                 f'<div class="api-status-pill">{SVG_ICONS["shield_check"]} Credencial activa en servidor</div>',
                 unsafe_allow_html=True,
             )
-        unlock_api = st.toggle("Desbloquear edición de API", value=False)
+
+        model_options = {
+            "Claude Sonnet 5.5 (Reasoning: Medium)": "anthropic/claude-sonnet-5.5",
+            "Claude Opus 5.5 (Reasoning: Medium)": "anthropic/claude-opus-5.5",
+        }
+        default_idx = 1 if "opus" in default_model_slug.lower() else 0
+        selected_model_label = st.selectbox(
+            "Modelo de razonamiento (Esfuerzo: Medium)",
+            options=list(model_options.keys()),
+            index=default_idx,
+            help="Ambos modelos se ejecutan con reasoning: {'effort': 'medium'}.",
+        )
+        model_slug = model_options[selected_model_label]
+
+        unlock_api = st.toggle("Desbloquear edición de clave API", value=False)
         api_key_input = st.text_input(
             "Clave OpenRouter",
             value=env_api_key,
             type="password",
             disabled=not unlock_api,
             help="Bloqueado por seguridad para evitar modificaciones accidentales.",
-        )
-        model_slug = st.text_input(
-            "Modelo de razonamiento",
-            value=default_model_slug,
-            disabled=not unlock_api,
         )
 
 # ================= PANEL PRINCIPAL =================
