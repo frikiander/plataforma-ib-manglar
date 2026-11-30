@@ -1,0 +1,20 @@
+# Seguridad: nunca subir claves privadas
+.env
+
+# Excluir PDFs y Excel pesados locales para que el repositorio de GitHub sea ultraligero
+*.pdf
+*.xlsx
+*.docx
+build_ib*.py
+*.bat
+
+# Entornos virtuales y caché de Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Archivos temporales de Office
+~$*.docx
+~$*.xlsx

@@ -1,0 +1,8 @@
+# Excluir PDFs pesados de referencia y archivos locales sensibles al desplegar en Railway
+*.pdf
+*.xlsx
+.env
+__pycache__/
+*.pyc
+build_ib*.py
+iniciar_plataforma.bat

@@ -1,0 +1,7 @@
+*.pdf
+*.xlsx
+.env
+__pycache__/
+*.pyc
+build_ib*.py
+iniciar_plataforma.bat

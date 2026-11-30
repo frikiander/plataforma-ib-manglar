@@ -1,0 +1,3228 @@
+{
+  "null": [
+    {
+      "categoria": "General",
+      "competencia": "Competencia",
+      "lapso": "",
+      "indicadores": [
+        "Indicadores"
+      ]
+    }
+  ],
+  "1er Grado": [
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Utiliza técnicas de cálculo mental para expresar el resultado de adiciones y sustracciones, realizando una operación sencilla o combinada.",
+      "lapso": "I lapso",
+      "indicadores": [
+        "Reconoce mentalmente cada unidad.",
+        "Suma y resta de  derecha, a izquierda.",
+        "Suma y resta de izquierda a derecha,  las decenas y luego las unidades.",
+        "Resuelve operaciones combinadas de una cifra de tres o cuatro términos."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Ordena y resuelve adiciones simples y complejas de dos o tres sumandos con cifras hasta la centena.",
+      "lapso": "I lapso",
+      "indicadores": [
+        "Ordena y resuelve adiciones simples, de dos o tres sumandos, con cifras hasta la decena.",
+        "Agrupa números que sumen una cantidad indicada.",
+        "Ordena y resuelve adiciones simples, de dos o tres sumandos, con cifras hasta la centena.",
+        "Ordena y resuelve adiciones de 3 dígitos con complejidad hasta la centena.",
+        "Completa adiciones en las que falte algún elemento."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Ordena y resuelve sustracciones simples con cantidades de 3 cifras.",
+      "lapso": "I lapso",
+      "indicadores": [
+        "Resuelve sustracciones simples hasta la decena.",
+        "Resuelve sustracciones simples con cantidades hasta la centena.",
+        "Completa sustracciones en las que falte algún elemento."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Resuelve problemas simples de lógica, utilizando procedimientos de adición y sustracción.",
+      "lapso": "I lapso",
+      "indicadores": [
+        "Resuelve problemas sencillos de adición.",
+        "Resuelve problemas simples de sustracción.",
+        "Resuelve problemas de lógica.",
+        "Resuelve problemas combinados de adición y sustracción."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Resuelve ejercicios de razonamiento básico utilizando la lógica.",
+      "lapso": "",
+      "indicadores": [
+        "Resuelve ejercicios de razonamiento básico utilizando la lógica."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Clasifica  objetos de manera concreta y simbólica, tomando en cuenta tres criterios: tamaño, forma y color.",
+      "lapso": "I lapso",
+      "indicadores": [
+        "Clasifica  objetos de manera simbólica, tomando en cuenta tres criterios: tamaño, forma, color, etc."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Agrupa en conjuntos colecciones de elementos, los clasifica de acuerdo a la cantidad que contienen y establece comparaciones entre ellos.",
+      "lapso": "I lapso",
+      "indicadores": [
+        "Identifica y forma el concepto de par, trío, cuarteto, quinteto y docena, a partir de unidades.",
+        "Establece relaciones \"más que\", \"menos que\", \"tantos como\",... comparando colecciones de elementos."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Construye y completa series gráficas discriminando figuras y colores.",
+      "lapso": "I lapso",
+      "indicadores": [
+        "Construye y completa series gráficas discriminando color."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Lee y escribe números naturales hasta la unidad de mil en números y letras.",
+      "lapso": "I lapso",
+      "indicadores": [
+        "Lee y escribe números naturales desde el 1 hasta el 99 en números.",
+        "Lee y escribe números naturales desde el 1 hasta el 99 en letras.",
+        "Lee y escribe números naturales desde el 1 hasta el 999 en numeros.",
+        "Lee y escribe números naturales desde el 1 hasta el 999 en letras."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce y escribe el número anterior y posterior a otro número.",
+      "lapso": "I lapso",
+      "indicadores": [
+        "Reconoce y escribe el número anterior y posterior a otro número."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce el valor posicional de los números hasta la decena.",
+      "lapso": "I lapso",
+      "indicadores": [
+        "Reconoce el valor posicional de los números (unidad y decena).",
+        "Compone y descompone números naturales en unidades y decenas.",
+        "Selección de la decena más cercana a un número natural dado, utilizando la línea recta (redondeo)."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce el valor posicional de los números hasta la centena.",
+      "lapso": "I lapso",
+      "indicadores": [
+        "Reconoce el valor posicional de losnúmeros (unidad, decena y centena).",
+        "Compone y descompone números naturales en unidades, decenas y centenas.",
+        "Selección de la centena más cercana a un número natural dado, utilizando la línea recta (redondeo)."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Construye y completa series numéricas progresivas, regresivas y alternas con cifras hasta la decena.",
+      "lapso": "",
+      "indicadores": [
+        "Construye y completa series numéricas progresivas con cifras hasta la decena.",
+        "Construye y completa series numéricas regresivas  con cifras hasta decena."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Construye y completa series gráficas y numéricas de forma progresiva y regresiva, con números comprendidos entre el 0 y el 500.",
+      "lapso": "",
+      "indicadores": [
+        "Construye y completa series gráficas y numéricas progresivas hasta el 500.",
+        "Construye y completa series gráficas y numéricas regresivas con números comprendidos entre el 0 y el 500."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Construye y completa series gráficas y numéricas de forma progresiva, regresiva y combinada, con números comprendidos entre el 0 y el 999.",
+      "lapso": "",
+      "indicadores": [
+        "Construye series numéricas progresivas hasta el 999.",
+        "Construye series numéricas regresivas con números comprendidos entre el 0 y el 999.",
+        "Construye y completa series numéricas realizando operaciones combinadas hasta el 999."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Compone y descompone números en sus combinaciones básicas.",
+      "lapso": "",
+      "indicadores": [
+        "Compone números en sus combinaciones básicas.",
+        "Descompone números en sus combinaciones básicas."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Compara cantidades de números naturales utilizando los signos: \"=\", \">\" y \"<\".",
+      "lapso": "I lapso",
+      "indicadores": [
+        "Compara cantidades de números naturales utilizando los signos: \"=\", \">\" y \"<\"."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce, escribe y utiliza, los números ordinales hasta el vigésimo.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce los números ordinales hasta el vigésimo.",
+        "Escribe los números ordinales hasta el vigésimo.",
+        "Utiliza los números ordinales hasta el vigésimo.",
+        "Establece diferencias entre cardinales y ordinales.",
+        "Resuelve problemas sencillos, a partir de información ligada a la ordinalidad y cardinalidad."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Utiliza la estadística para expresar la frecuencia de un número de elementos agrupados en una clase.",
+      "lapso": "",
+      "indicadores": [
+        "Recolecta información y la agrupa según determinadas características dentro de una tabla de frecuencia.",
+        "Compara cantidades haciendo uso de la estadística, respondiendo a preguntas tales como: ¿cuál es el dato más frecuente, menos frecuente o tan frecuente como?",
+        "Expresa oralmente la información que dan las gráficas."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Ordena y resuelve adiciones simples, de dos o tres sumandos, con cifras hasta la decena.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve adiciones simples, de dos o tres sumandos, con cifras hasta la decena.",
+        "Agrupa números que sumen una cantidad indicada."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Ordena y resuelve adiciones simples, de dos o tres sumandos, con cifras hasta la centena.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve adiciones simples, de dos o tres sumandos, con cifras hasta la centena.",
+        "Agrupa números que sumen una cantidad indicada."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Ordena y resuelve adiciones de 3 dígitos con complejidad hasta la decena.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve adiciones de 3 dígitos con complejidad hasta la decena.",
+        "Agrupa números que sumen una cantidad indicada."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Ordena y resuelve adiciones de 3 dígitos con complejidad hasta la centena.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve adiciones de 3 dígitos con complejidad hasta la centena."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Completa adiciones en las que falte algún elemento.",
+      "lapso": "",
+      "indicadores": [
+        "Agrupa números que sumen una cantidad indicada.",
+        "Completa adiciones en las que falte algún elemento."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Ordena y resuelve sustracciones simples hasta la decena.",
+      "lapso": "",
+      "indicadores": [
+        "Resuelve sustracciones simples hasta la decena."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Ordena y resuelve sustracciones simples con cantidades de 3 cifras.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve sustracciones  con complejidad hasta la decena."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Ordena y resuelve sustracciones de 3 dígitos con complejidad hasta la decena.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve sustracciones simples con cantidades de 3 cifras."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Ordena y resuelve sustracciones de 3 dígitos con complejidad hasta la centena.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve sustracciones de 3 dígitos con complejidad hasta la centena."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Completa sustracciones en las que falte algún elemento.",
+      "lapso": "",
+      "indicadores": [
+        "Completa sustracciones en las que falte algún elemento."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Lee la hora e identifica las horas \"en punto\" e “y media” en forma concreta y gráfica, utilizando diferentes tipos de relojes.",
+      "lapso": "",
+      "indicadores": [
+        "Lee la hora e identifica las horas \"en punto\" e “y media” en forma concreta y gráfica, utilizando diferentes tipos de relojes."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce y ordena secuencialmente los días de la semana y los meses del año.",
+      "lapso": "",
+      "indicadores": [
+        "Determina secuencias de acciones en el tiempo que se producen en un día (mañana, tarde, noche).",
+        "Reconoce los días de la semana.",
+        "Ordena secuencialmente los días de la semana.",
+        "Reconoce los meses del año.",
+        "Ordena secuencialmente los meses del año.",
+        "Utiliza el calendario en la planificación de actividades."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Identifica las unidades de medida a utilizar en situaciones concretas o semiconcretas.",
+      "lapso": "",
+      "indicadores": [
+        "Diferencia y compara el peso de algunos objetos.",
+        "Discrimina la capacidad de varios envases y realiza comparaciones entre ellos."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Identifica los diferentes tipos de medida no convencionales: manos, pies, comparación de objetos y tipos de medida convencionales: metro y centímetro, para medir objetos de su entorno.",
+      "lapso": "",
+      "indicadores": [
+        "Mide longitudes de objetos ubicados en su entorno, utilizando las medidas de longitud  no convencionales (manos, pies, objetos, etc.).",
+        "Realización de comparaciones de longitudes: alto-bajo, largo-corto.",
+        "Identifica los diferentes tipos de medidas convencionales: metro y centímetro, para medir objetos.",
+        "Mide longitudes de objetos ubicados en su entorno, utilizando las medidas de longitud  convencionales (metro y centímetro)."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Utiliza y establece relaciones de masa utilizando  la unidad kilo, medio kilo y un cuarto de kilo.",
+      "lapso": "",
+      "indicadores": [
+        "Utiliza medidas de masa utilizando  la unidad kilo, medio kilo y un cuarto de kilo.",
+        "Establece relaciones entre las medidas de un cuarto de kilo, medio kilo, y el kilo."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Utiliza y establece relaciones de capacidad utilizando  la unidad litro, medio litro, y un cuarto de litro.",
+      "lapso": "",
+      "indicadores": [
+        "Utiliza y establece relaciones de capacidad utilizando  la unidad litro, medio litro, un cuarto de litro.",
+        "Utiliza las medidas de capacidad utilizando  la unidad litro, medio litro, y un cuarto de litro.",
+        "Establece relaciones de capacidad utilizando  la unidad litro, medio litro, y un cuarto de litro.",
+        "Coloca la regla en dirección correcta."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Ubica objetos en el espacio siguiendo instrucciones de posición y orientación, según un sistema de referencia.",
+      "lapso": "",
+      "indicadores": [
+        "Ubica objetos en el espacio siguiendo instrucciones de posición y orientación (abajo, debajo, encima, arriba, detrás, afuera, a la izquierda, a la derecha).",
+        "Determina la ubicación espacial de un cuerpo respecto a otro, ya sea fijo o en movimiento, a través del uso de algún sistema de referencia.",
+        "Utilización de las expresiones \"cerca\", \"al lado de\", \"aquí\", \"lejos\", \"más cerca\", \"más lejos\", \"colocar entre\" al comparar y ubicar objetos en el espacio.",
+        "Realiza cambios de posición y orientación (juegos, bailes,...)."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Reconoce, traza y mide líneas rectas, discriminando sus elementos.",
+      "lapso": "",
+      "indicadores": [
+        "Traza líneas rectas a partir de un punto y otra línea dada.",
+        "Mide líneas rectas usando regla u otra medida no convencional.",
+        "Identifica líneas rectas paralelas y perpendiculares.",
+        "Identifica puntos que pertenecen y no pertenecen a una línea o segmento.",
+        "Traza figuras a partir de puntos y segmentos."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Identifica y construye  figuras planas utilizando el lenguaje propio de la geometría.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica las figuras planas (rectángulo, cuadrado y triángulo).",
+        "Utilización de los términos: círculo, circular, cuadrado, rectángulo, rectangular, triángulo y triangular de manera adecuada en diversas situaciones.",
+        "Formación por composición y descomposición de figuras planas partiendo de otras.",
+        "Completa la mitad de una figura para conseguir imágenes simétricas (papel cuadriculado, geoplano,...)."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Identifica el círculo y la circunferencia en el entorno diferenciándolos entre sí.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica el círculo utilizando las bases del cono y el cilindro.",
+        "Reconoce la diferencia entre círculo y circunferencia.",
+        "Discrimina los círculos en un conjunto de figuras planas."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Reconoce la simetría como la correspondencia entre dos partes de una figura con respecto a un eje.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica la correspondencia que existe entre una parte y otra de una figura con respecto a un punto dado.",
+        "Reconoce la línea de simetría en una figura."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Identifica los diferentes cuerpos geométricos: cilindro, cono, esfera, paralelepípedo, cubo y pirámide.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica los diferentes cuerpos geométricos (cilindro, cono, esfera, paralelepípedo, cubo y pirámide).",
+        "Establecimiento de semejanzas y diferencias entre cuerpos geométricos a través de la manipulación.",
+        "Incorpora al lenguaje las palabras: cono, paralelepípedo, cubo, esfera y pirámide.",
+        "Construye cuerpos geométricos usando diferentes materiales (plastilina, arcilla, masa,...)."
+      ]
+    }
+  ],
+  "2do Grado": [
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Utiliza técnicas de cálculo mental para expresar el resultado de adiciones y sustracciones, realizando  operaciones  sencillas o combinadas.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce mentalmente cada unidad.",
+        "Suma y resta de izquierda a derecha, agrupando las decenas y luego las unidades.",
+        "Suma y resta dobles.",
+        "Suma usando dobles más  y menos uno.",
+        "Suma múltiplos de 10.",
+        "Reconoce los números compatibles que igualan una cantidad a un número superior terminado en 0.",
+        "Resuelve operaciones combinadas de una cifra de tres o cuatro términos."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Lee y escribe números naturales hasta la unidad de mil en números y letras.",
+      "lapso": "",
+      "indicadores": [
+        "Lee y escribe números naturales desde el 1 hasta el 9999 en números.",
+        "Lee y escribe números naturales desde el 1 hasta el 9999 en letras."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Lee y escribe números naturales hasta la decena de mil en números.",
+      "lapso": "",
+      "indicadores": [
+        "Lee y escribe números naturales desde el 1 hasta el 99999 en números."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Lee y escribe números naturales hasta la decena de mil en letras.",
+      "lapso": "",
+      "indicadores": [
+        "Lee y escribe números naturales desde el 1 hasta el 99999 en letras."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Lee y escribe números naturales hasta la centena de mil en números.",
+      "lapso": "",
+      "indicadores": [
+        "Lee y escribe números naturales desde el 1 hasta el 999999 en números."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Lee y escribe números naturales hasta la centena de mil en letras.",
+      "lapso": "",
+      "indicadores": [
+        "Lee y escribe números naturales desde el 1 hasta el 999999 en letras."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Construye y completa series gráficas discriminando figuras y colores.",
+      "lapso": "",
+      "indicadores": [
+        "Construye y completa series gráficas discriminando color.",
+        "Construye y completa series gráficas discriminando formas."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Construye y completa series numéricas progresivas, regresivas y alternas con cifras hasta la unidad de mil.",
+      "lapso": "",
+      "indicadores": [
+        "Construye y completa series numéricas progresivas con cifras hasta la unidad de mil.",
+        "Construye y completa series numéricas regresivas con cifras hasta la unidad de mil.",
+        "Determina el patròn de una serie numèrica",
+        "Reconoce y escribe el número anterior y posterior a otro número."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Ordena y resuelve adiciones complejas, de dos o tres sumandos, con cantidades hasta la unidad de mil.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve adiciones complejas, de dos o tres sumandos, con cantidades hasta la unidad de mil.",
+        "Completa adiciones en las que falte algún elemento o cifra."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Ordena y resuelve adiciones complejas, de dos o tres sumandos, con cifras hasta la decena de mil.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve adiciones complejas, de dos o tres sumandos, con cifras hasta la decena de mil."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Ordena y resuelve adiciones compleja,s de dos o tres sumandos, con cifras hasta la centena de mil.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve adiciones compleja,s de dos o tres sumandos, con cifras hasta la centena de mil."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Completa adiciones en las que falte algún elemento o cifra.",
+      "lapso": "",
+      "indicadores": [
+        "Completa adiciones en las que falte algún elemento o cifra."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Ordena y resuelve sustracciones complejas con cantidades hasta la unidad de mil.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve sustracciones complejas con cantidades hasta la unidad de mil."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Ordena y resuelve sustracciones complejas con cifras hasta la decena de mil.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve sustracciones complejas con cifras hasta la decena de mil."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Ordena y resuelve sustracciones complejas con cifras hasta la centena de mil.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve sustracciones complejas con cifras hasta la centena de mil."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Verifica en forma escrita o verbal, que la diferencia más el sustraendo da como resultado el minuendo.",
+      "lapso": "",
+      "indicadores": [
+        "Verifica en forma escrita o verbal, que la diferencia más el sustraendo da como resultado el minuendo."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Completa sustracciones en las que falte alguna o algunas cifras.",
+      "lapso": "",
+      "indicadores": [
+        "Completa sustracciones en las que falte alguna o algunas cifras."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Resuelve problemas simples de lógica utilizando procedimientos de adición y sustracción.",
+      "lapso": "",
+      "indicadores": [
+        "Resuelve problemas sencillos de adición.",
+        "Resuelve problemas simples de sustracción.",
+        "Resuelve problemas de lógica."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Ordena y resuelve multiplicaciones de un número de una cifra por uno de hasta 3 dígitos.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve multiplicaciones de un número de una cifra por uno de hasta 5 dígitos."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Compara cantidades de números naturales utilizando los signos: \"=\", \">\" y \"<\".",
+      "lapso": "",
+      "indicadores": [
+        "Compara cantidades de números naturales utilizando los signos: \"=\", \">\" y \"<\".",
+        "Reconoce y escribe el número anterior y posterior a otro número."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce el valor absoluto y relativo de una cifra hasta la unidad de mil.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce el valor absoluto y relativo de una cifra hasta la unidad de mil.",
+        "Selecciona la decena, centena o unidad de mil, más cercana a un número natural dado utilizando la línea recta (redondeo).",
+        "Selecciona la decena, centena, unidad de mil o decena de mil, más cercana a un número natural dado utilizando la línea recta (redondeo)."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce el valor absoluto y relativo de una cifra hasta la centena de mil.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce el valor absoluto y relativo de una cifra hasta la centena de mil.",
+        "Selecciona la decena, centena, unidad de mil, decena de mil o centena de mil, más cercana a un número natural dado utilizando la línea recta (redondeo)."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Compone y descompone números naturales en sus combinaciones básicas.",
+      "lapso": "",
+      "indicadores": [
+        "Descompone números naturales en sus combinaciones básicas. ( 8= 5 + 3, 8= 8+0).",
+        "Descompone cualquier número hasta la unidad de mil utilizando el principio aditivo (235= 200+30+5)."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce y escribe los números pares e impares.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce números pares.",
+        "Reconoce números impares."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce, escribe y utiliza los números ordinales hasta el quincuagésimo.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce, escribe y utiliza, los números ordinales."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Organiza  y representa datos, manejando el término frecuencia en tablas, sacando  conclusiones en forma oral y escrita, sobre la información que proporcionan los datos.",
+      "lapso": "",
+      "indicadores": [
+        "Recolecta y organiza datos en tablas de  frecuencia.",
+        "Representa en gráficos de barra y pictogramas  la información estadística.",
+        "Interpreta y saca conclusiones en forma oral y escrita sobre la información que proporcionan tablas, diagramas y gráficos estadísticos, respondiendo preguntas como ¿cuál es el dato más frecuente, menos frecuente o tan frecuente como?"
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Identifica y utiliza los nombres que reciben los elementos de una adición: sumandos y suma.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica y utiliza los nombres que reciben los elementos de una adición: sumandos y suma."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Identifica y utiliza los nombres que reciben los elementos de una sustracción: minuendo, sustraendo y diferencia.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica y utiliza los nombres que reciben los elementos de una sustracción: minuendo, sustraendo y diferencia."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce y aplica la propiedad conmutativa a la adición de números.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce y aplica la propiedad conmutativa a la adición de números."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Identifica y utiliza los nombres que reciben los elementos de una multiplicación: factores y producto.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica y utiliza los nombres que reciben los elementos de una multiplicación: factores y producto."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Conoce y aplica los términos doble, triple y cuádruple en el cálculo mental y en la resolución de problemas.",
+      "lapso": "",
+      "indicadores": [
+        "Aplica los términos doble, triple y cuádruple en cálculos mentales.",
+        "Aplica los términos doble, triple y cuádruple en la resolución de problemas."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Interpreta, ordena y resuelve multiplicaciones hasta la centena utilizando las tablas del 1 al 5.",
+      "lapso": "",
+      "indicadores": [
+        "Construye y memoriza las tablas del 1 al 5.",
+        "Transforma la expresión numérica de sumandos iguales a una expresión de multiplicación.",
+        "Resuelve multiplicaciones de un número de una cifra por uno de tres cifras."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Interpreta, ordena y resuelve multiplicaciones hasta la centena utilizando las tablas del 1 al 10.",
+      "lapso": "",
+      "indicadores": [
+        "Construye y memoriza las tablas del 1 al 10.",
+        "Transforma la expresión numérica de sumandos iguales a una expresión de multiplicación.",
+        "Resuelve multiplicaciones de un número de una cifra por uno de tres cifras."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Ordena y resuelve multiplicaciones  de un número de una cifra por uno de hasta 5 dígitos.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve multiplicaciones  de un número de una cifra por uno de hasta 5 dígitos."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Completa multiplicaciones en las que falte algún elemento o cifra.",
+      "lapso": "",
+      "indicadores": [
+        "Completa multiplicaciones en las que falte algún elemento o cifra."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Realiza multiplicaciones por la unidad seguida de ceros.",
+      "lapso": "",
+      "indicadores": [
+        "Realiza multiplicaciones por la unidad seguida de ceros."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Utiliza y establece relaciones de capacidad utilizando  la unidad litro, medio litro, y un cuarto de litro.",
+      "lapso": "",
+      "indicadores": [
+        "Utiliza y establece relaciones de capacidad utilizando  la unidad litro, medio litro, un cuarto de litro.",
+        "Utiliza las medidas de capacidad utilizando  la unidad litro, medio litro, y un cuarto de litro.",
+        "Establece relaciones de capacidad utilizando  la unidad litro, medio litro, y un cuarto de litro."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Utiliza y establece relaciones de peso utilizando  la unidad kilo, medio kilo y un cuarto de kilo.",
+      "lapso": "",
+      "indicadores": [
+        "Utiliza medidas de peso utilizando  la unidad kilo, medio kilo y un cuarto de kilo.",
+        "Establece relaciones entre las medidas de un cuarto de kilo, medio kilo, y el kilo.",
+        "Establece relación entre la hora, el día, la semana, el mes y el año.",
+        "Utiliza el calendario en la planificación de actividades."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Lee y escribe en el reloj las horas, las medias horas y los cuartos de horas.",
+      "lapso": "",
+      "indicadores": [
+        "Lee y escribe en el reloj las horas, las medias horas y los cuartos de horas."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Resuelve y elabora problemas sencillos referentes a las relaciones temporales.",
+      "lapso": "",
+      "indicadores": [
+        "Resuelve y elabora problemas sencillos referentes a las relaciones temporales."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Identifica el sistema monetario venezolano y aplica sus conocimientos en la resolución de problemas.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica el bolívar como unidad, los diez bolívares como decena y los 100 bolívares como la centena del sistema de numeración decimal.",
+        "Establece relaciones entre las monedas y las diferentes denominaciones del papel moneda.",
+        "Determina las monedas o papel moneda necesarios para reunir una cantidad concreta.",
+        "Resuelve y elabora problemas relacionados al sistema monetario."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Practica el uso de la regla siguiendo distintas instrucciones.",
+      "lapso": "",
+      "indicadores": [
+        "Repasa las líneas siguiendo la dirección de las flechas.",
+        "Coloca la regla en dirección correcta."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Utiliza las escuadras para trazar rectas paralelas y perpendiculares.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica los tipos de escuadra.",
+        "Copia modelos de rectas utilizando las dos escuadras."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Utiliza correctamente el compás para el trazado de circunferencias.",
+      "lapso": "",
+      "indicadores": [
+        "Traza circunferencias de distintos diámetros haciendo uso del compás."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Reconoce, traza y mide líneas rectas identificando sus elementos.",
+      "lapso": "",
+      "indicadores": [
+        "Traza líneas rectas a partir de un punto y otra línea dada.",
+        "Mide líneas rectas usando regla.",
+        "Reconoce el segmento como parte de la línea.",
+        "Identifica puntos que pertenecen y no pertenecen a una línea o segmento.",
+        "Traza figuras a partir de puntos y segmentos."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Identifica cuando una línea es curva discriminando las de las rectas.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce la diferencia entre línea curva y línea recta.",
+        "Mide líneas curvas usando regla u otra medida no convencional."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Reconoce cuando 2 líneas son rectas y cuando perpendiculares.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica líneas rectas paralelas y perpendiculares.",
+        "Traza rectas paralelas y perpendiculares utilizando las dos escuadras."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Identifica y construye ángulos, según su apertura midiendolos con el transportador.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica tipos de ángulos.",
+        "Construye ángulos a partir de otros, usando regla y compás.",
+        "Construye ángulos usando el transportador.",
+        "Mide el ángulo que se forma entre dos rectas dadas."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Reconoce, traza y mide líneas poligonales abiertas y cerradas.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce las líneas poligonales abiertas y cerradas.",
+        "Traza líneas poligonales abiertas y cerradas.",
+        "Mide líneas poligonales abiertas y cerradas."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Reconoce la simetría como la correspondencia entre dos partes de una figura con respecto a un eje.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica la correspondencia que existe entre una parte y otra de una figura con respecto a un punto dado.",
+        "Reconoce la línea de simetría en una figura."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Identifica, compara y traza figuras planas utilizando la regla y compás.",
+      "lapso": "",
+      "indicadores": [
+        "Compara figuras planas por el número de lados.",
+        "Identifica las partes de una figura plana, (vértice y lado).",
+        "Traza figuras planas (triángulos, cuadrados y rectángulos) de acuerdo a las medidas dadas.",
+        "Reconoce que las figuras planas: rectángulo, cuadrado y triángulo, están determinadas por líneas poligonales cerradas; y el círculo por una línea curva cerrada.",
+        "Forma figuras planas por composición y descomposición de otras figuras.",
+        "Resuelve problemas que involucren propiedades de figuras bidimensionales."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Identifica y construye el círculo, la elipse y la parábola.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica el círculo, la elipse y la parábola.",
+        "Construye el círculo (compás), la elipse (tira) y la parábola (tira)."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Identifica, compara y construye cuerpos geométricos en función de caras, aristas y vértices.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce la esfera, el cilindro, el cono, el paralelepípedo, el cubo y la pirámide como cuerpos geométricos.",
+        "Identifica el número de caras, aristas y vértices, de cada uno de los cuerpos geométricos.",
+        "Construye cuerpos geométricos en cartulina, pitillos, plastilina o cualquier otro material.",
+        "Establece diferencias y semejanzas entre cuerpos geométricos en función de caras, bases, aristas y vértices.",
+        "Compara cuerpos geométricos por el número de caras.",
+        "Reconoce la diferencia entre un cuerpo geométrico y un sólido.",
+        "Formación por composición y descomposición de cuerpos geométricos partiendo de otros.",
+        "Resuelve problemas que involucren propiedades de figuras tridimensionales.",
+        "Identifica figuras bidimensionales usando secciones de los cuerpos tridimensionales."
+      ]
+    }
+  ],
+  "3er Grado": [
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Utiliza técnicas de cálculo mental para expresar el resultado de adiciones y sustracciones, realizando una operación sencilla o combinada.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce mentalmente cada unidad.",
+        "Suma y resta  de izquierda a derecha, agrupando las decenas y luego las unidades.",
+        "Suma y resta dobles.",
+        "Sumar usando dobles más  y menos uno.",
+        "Suma agrupando múltiplos de 10.",
+        "Reconoce los números compatibles que igualan una cantidad a un número superior terminado en 0.",
+        "Resuelve multiplicaciones sencillas por dobles, triples y decenas.",
+        "Resuelve operaciones combinadas de una cifra de tres o cuatro términos.",
+        "Utiliza técnicas de cálculo mental para expresar adiciones, sustracciones, multiplicaciones y divisiones."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Lee y escribe números naturales enteros desde el 1 hasta la centena de millón en números y en letras.",
+      "lapso": "",
+      "indicadores": [
+        "Lee y escribe números naturales desde el 1 hasta el 999 999 999 en numeros.",
+        "Lee y escribe números naturales desde el 1 hasta el  999 999 999 en letras."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Lee y escribe números naturales hasta la centena de mil en números y letras .",
+      "lapso": "",
+      "indicadores": [
+        "Lee y escribe números naturales desde el 1 hasta el 999.999 en números.",
+        "Lee y escribe números naturales desde el 1 hasta el 999.999 en letras."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Lee y escribe números naturales enteros hasta la unidad de millón y decimales hasta la milésima, en números y letras.",
+      "lapso": "",
+      "indicadores": [
+        "Lee y escribe números naturales enteros desde el 1 hasta el 9.999.999 y decimales desde el 0,1 hasta el 0,001 en números.",
+        "Lee y escribe números naturales enteros desde el 1 hasta el 9.999.999 y decimales desde el 0,1 hasta el 0,001 en letras."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Construye y completa series gráficas discriminando figuras y colores.",
+      "lapso": "",
+      "indicadores": [
+        "Construye y completa series gráficas discriminando color.",
+        "Construye y completa series gráficas discriminando formas."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Construye y completa series numéricas progresivas, regresivas y alternas con cifras hasta la decena de mil.",
+      "lapso": "",
+      "indicadores": [
+        "Construye y completa series numéricas progresivas con cifras hasta la unidad de mil.",
+        "Construye y completa series numéricas regresivass con cifras hasta la unidad de mil.",
+        "Construyes series alternas con patrones de adición, sustración y multiplicación.",
+        "Identifica el patrón de una serie de adición y sustración.",
+        "Descubre el patrón de los múltiplos de 2 y de 5.",
+        "Reconoce y escribe el número anterior y posterior a otro número."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Ordena y resuelve adiciones complejas, de dos o tres sumandos, con cantidades hasta la centena de mil.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve adiciones complejas, de dos o tres sumandos, con cantidades hasta la unidad de mil.",
+        "Completa adiciones en las que falte algún elemento o cifra."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Ordena y resuelve sustracciones complejas con cantidades hasta la centena de de mil.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve sustracciones complejas con cantidades hasta la centena  de mil."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Resuelve problemas simples de lógica utilizando procedimientos de adición y sustracción.",
+      "lapso": "",
+      "indicadores": [
+        "Resuelve problemas sencillos de adición.",
+        "Resuelve problemas simples de sustracción.",
+        "Resuelve problemas de lógica.",
+        "Resuelve problemas de multiplicación."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Ordena y resuelve multiplicaciones  de un número de una cifra por uno de hasta 3 dígitos.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve multiplicaciones  de un número de una cifra por uno de hasta 5 dígitos.",
+        "Construye y memoriza las tablas del 1 al 10."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Utiliza los números naturales y decimales  para nombrar, contar, ordenar o medir.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce la recta númerica.",
+        "Ubica números naturales en la recta numérica.",
+        "Utiliza la línea recta para ubicar números naturales y realizar redondeos."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce el valor absoluto y relativo de una cifra hasta la decena de mil.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce el valor absoluto y relativo de una cifra hasta la decena de mil."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce el valor absoluto y relativo de una cifra hasta la centena  de mil.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce el valor absoluto y relativo de una cifra hasta la centena  de mil."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce el valor absoluto y relativo de una cifra hasta la unidad de millón.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce el valor absoluto y relativo de una cifra hasta la unidad de millón."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Compone y descompone números naturales en sus combinaciones básicas.",
+      "lapso": "",
+      "indicadores": [
+        "Descompone cualquier número hasta la decena de mil  de mil utilizando el principio aditivo (235= 200+30+5).",
+        "Descompone números naturales en sus combinaciones básicas. ( 8= 5 + 3, 8= 8+0).",
+        "Compone cualquier número hasta la decena  de mil  de mil utilizando el principio aditivo (235= 200+30+5).",
+        "Compone números naturales en sus combinaciones básicas. ( 8= 5 + 3, 8= 8+0)",
+        "Compone y descompone números naturales en unidades, decenas, centenas, unidades de mil y decenas de mil, centena de mil y unidad de millón."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Compara cantidades de números naturales utilizando los signos: \"=\", \">\" y \"<\".",
+      "lapso": "",
+      "indicadores": [
+        "Establece relaciones de transitividad entre números, utilizando los signos \"=\", \">\" y \"<\".",
+        "Reconoce y escribe el número anterior y posterior a otro número.",
+        "Compara y ordena los números naturales en la recta numérica utilizando las relaciones \"mayor que\", \"menor que\" e \"igual que\"."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce y escribe los números pares e impares.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce y escribe números impares.",
+        "Reconoce y escribe números pares."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Discrimina números primos y compuestos.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce los números primos y sus características.",
+        "Identifica números compuestos."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Lee, escribe e identifica la posición de los objetos utilizando los números ordinales desde el primero hasta el centésimo.",
+      "lapso": "",
+      "indicadores": [
+        "Lee, escribe e identifica la posición de los objetos utilizando los números ordinales desde el 1º hasta 100º."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconocimiento del valor absoluto y relativo de una cifra desde la milésima hasta la unidad de millón.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce, escribe y lee, números decimales.",
+        "Identifica la parte entera y decimal de un número.",
+        "Reconoce el valor absoluto y relativo de una cifra desde la milésima hasta la unidad de millón.",
+        "Utiliza la línea recta para ubicar números decimales y realizar redondeos.",
+        "Compone y descompone números decimales en  milésimas, centésimas, décimas, unidades, decenas, centenas, unidades de mil y decenas de mil, centena de mil y unidad de millón."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Escribe y transforma fracciones en números decimales",
+      "lapso": "",
+      "indicadores": [
+        "Relaciona las fracciones 1/10, 1/100, 1/1000 con los términos décimas, centésimas y milésimas.",
+        "Convierte fracciones cuyo denominador es la unidad seguida de ceros en números decimales.",
+        "Lee, escribe e identifica la posición de los objetos utilizando los números ordinales desde el 1º hasta 100º."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Conoce el concepto de adición e identifica sus partes.",
+      "lapso": "",
+      "indicadores": [
+        "Conoce el concepto de adición e identifica sus partes."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Ordena y resuelve adiciones complejas de dos o tres sumandos con cifras hasta la decena de mil.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve adiciones complejas de dos o tres sumandos con cifras hasta la decena de mil."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Ordena y resuelve adiciones complejas de dos o tres sumandos con cifras hasta la centena de mil.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve adiciones complejas de dos o tres sumandos con cifras hasta la centena de mil."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Ordena y resuelve adiciones complejas de dos o tres sumandos con cifras enteras hasta la unidad de millón y decimales hasta la milésima.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve adiciones complejas de dos o tres sumandos con cifras enteras hasta la unidad de millón y decimales hasta la milésima."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Completa adiciones en las que falte algún elemento o cifra.",
+      "lapso": "",
+      "indicadores": [
+        "Completa adiciones en las que falte algún elemento."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce y aplica la propiedad conmutativa a la adición de números.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce y aplica la propiedad conmutativa a la adición de números."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce y aplica la propiedad asociativa a la adición de números.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce y aplica la propiedad asociativa a la adición de números."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Conoce el concepto de sustracción e identifica sus partes.",
+      "lapso": "",
+      "indicadores": [
+        "Conoce el concepto de sustracción e identifica sus partes."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Ordena y resuelve sustracciones complejas con cifras hasta la decena de mil.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve sustracciones complejas con cifras hasta la decena de mil."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Ordena y resuelve sustracciones complejas con cifras hasta la centena de mil.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve sustracciones complejas con cifras hasta la centena de mil."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Ordena y resuelve sustracciones complejas con cifras enteras hasta la unidad de millón y decimales hasta la milésima.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve sustracciones complejas con cifras enteras hasta la unidad de millón y decimales hasta la milésima."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Completa sustracciones en las que falte alguna o algunas cifras.",
+      "lapso": "",
+      "indicadores": [
+        "Completa sustracciones en las que falte algún elemento."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Verifica en forma escrita o verbal que la diferencia más el sustraendo da como resultado el minuendo.",
+      "lapso": "",
+      "indicadores": [
+        "Verifica en forma escrita o verbal que la diferencia más el sustraendo da como resultado el minuendo."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Ordena y resuelve  multiplicaciones de una cifra con números hasta la decena de mil.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve  multiplicaciones de una cifras con números hasta la centena de mil."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Ordena y resuelve  multiplicaciones de dos cifras con números hasta la centena de mil.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve  multiplicaciones de dos cifras con números hasta la centena de mil."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Ordena y resuelve  multiplicaciones de dos cifras con números hasta la unidad de millón.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve  multiplicaciones de dos cifras con números hasta la unidad de millón."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Completa multiplicaciones en las que falte algún elemento o cifra.",
+      "lapso": "",
+      "indicadores": [
+        "Completa multiplicaciones en las que falte algún elemento."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Resuelve multiplicaciones en las cuales uno de los factores es un número natural, y el otro es la unidad seguida de cero.",
+      "lapso": "",
+      "indicadores": [
+        "Resuelve multiplicaciones en las cuales uno de los factores es un número natural o decimal, y el otro es la unidad seguida de ceros."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce y aplica las propiedades de la multiplicación: conmutativa, asociativa, factor cero y elemento neutro.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce y aplica la propiedad conmutativa de la multiplicación de números naturales.",
+        "Reconoce y aplica la propiedad asociativa de la multiplicación de números naturales.",
+        "Reconoce y aplica la propiedad distributiva de  la multiplicación de números naturales.",
+        "Identifica y aplica el elemento neutro de la multiplicación de números naturales.",
+        "Identifica y aplica el  factor cero  en  la multiplicación de números naturales."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Comprende el concepto de división a partir de situaciones concretas, identifica los elementos de la misma y realiza divisiones de una cifra, exactas e inexactas.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica y maneja el concepto y los elementos de la división de números naturales."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Resuelve divisiones exactas e inexactas, de una cifra, con números hasta la decena de mil.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica y resuelve los tipos de división (exacta) de una sola cifra.",
+        "Identifica y resuelve los tipos de división (inexacta) de una sola cifra."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Completa divisiones en las que falte algún elemento.",
+      "lapso": "",
+      "indicadores": [
+        "Completa divisiones en las que falte alguna o algunas cifras.",
+        "Completa divisiones en las que falte algún elemento."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Identifica los múltiplos de un número natural.",
+      "lapso": "",
+      "indicadores": [
+        "Crea y explica el término de múltiplo de un número natural, crea ejemplos.",
+        "Construcción de los múltiplos de 2 y de 5, comenzando por cero (usando las tablas de multiplicar, la calculadora).",
+        "Descubre el patrón de los múltiplos de 2 y de 5."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Identifica los divisores de un número natural.",
+      "lapso": "",
+      "indicadores": [
+        "Crea y explica el término de divisores de un número natural y da ejemplos."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Define y reconoce la fracción y sus elementos.",
+      "lapso": "",
+      "indicadores": [
+        "Representa en forma gráfica las actividades prácticas de dividir objetos concretos.",
+        "Identifica los elementos de una fracción: numerador y denominador.",
+        "Representar y comparar fracciones con denominadores comunes en rectas numéricas",
+        "Lee fracciones, usando las expresiones un tercio, un cuarto etc.",
+        "Amplifica fracciones,  a partir de una fracción dada."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Compara fracciones de igual numerador e igual denominador así como con diferente numerador y denominador, utilizando los signos: \"=\", \">\" y \"<\".",
+      "lapso": "",
+      "indicadores": [
+        "Compara fracciones de igual numerador, utilizando los signos: \"=\", \">\" y \"<\".",
+        "Compara fracciones de igual denominador, utilizando los signos: \"=\", \">\" y \"<\"."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Representa fracciones equivalentes en forma gráfica y numérica, estableciendo comparaciones, aplicando adecuadamente los términos y propiedades de la misma.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica las fracciones equivalentes haciendo uso de material concreto y las representa en forma gráfica y numérica.",
+        "Obtiene fracciones equivalentes por medio de la amplificación.",
+        "Simplifica fracciones,  a partir de una fracción dada."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Realiza operaciones de fracciones de igual denominador a partir de planteamientos concretos.",
+      "lapso": "",
+      "indicadores": [
+        "Suma  y resta fracciones con igual denominador.",
+        "Resta fracciones de igual denominador."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Organiza  y representa datos, manejando el término frecuencia en tablas y gráficos.",
+      "lapso": "",
+      "indicadores": [
+        "Recolecta y organiza datos en tablas de frecuencia.",
+        "Representa en gráficos de barra y pictogramas  la información estadística."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Interpreta y saca conclusiones en forma oral y escrita sobre la información que proporcionan tablas, diagramas y gráficos estadísticos.",
+      "lapso": "",
+      "indicadores": [
+        "Respondiendo preguntas como ¿cuál es el dato más frecuente, menos frecuente o tan frecuente como? a partir de la informaciòn de tablas y gràficos",
+        "Respondiendo preguntas como ¿cuál es el dato más frecuente, menos frecuente o tan frecuente como? a partir de la información de tablas y gráficos."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Establece la probabilidad de un evento a partir de comparaciones de casos de la vida cotidiana.",
+      "lapso": "",
+      "indicadores": [
+        "Establece comparaciones utilizando el vocabularios más probable, menos probable e igual de probable.",
+        "Identifica la probabilidad de un suceso a degùn las afirmaciones: seguro, probable, improbable e imposible."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Mide longitudes de objetos,  identifica las unidades de metro, medio metro, cuarto de metro, centímetro, decímetro y milímetro y realiza conversiones de las medidas.",
+      "lapso": "",
+      "indicadores": [
+        "Mide longitudes de objetos con el uso de la regla, cinta métrica, etc.",
+        "Mide longitudes de objetos ubicados en su entorno, utilizando las expresiones de metro, decímetro y centímetro.",
+        "Realiza conversiones de múltiplos a submúltiplos y viceversa."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Identifica múltiplos y submúltiplos de las unidades de capacidad: litro (medio litro, cuarto de litro, mililitro) y realiza equivalencias de una unidad mayor a una unidad menor y viceversa.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica múltiplos y submúltiplos de las unidades de capacidad: litro (medio litro, cuarto de litro, mililitro).",
+        "Realiza conversiones de medidas de capacidad."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Identifica múltiplos y submúltiplos de las unidades de masa : kilo (medio kilo, cuarto de kilo) y realiza equivalencias de una unidad mayor a una menor y viceversa.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica múltiplos y submúltiplos de las unidades de peso: kilo (medio kilo, cuarto de kilo).",
+        "Realiza conversiones de medidas de peso."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Identifica y relaciona las medidas de tiempo: segundo, minuto, hora, día, semana, mes, año, quinquenio, década y siglo.",
+      "lapso": "",
+      "indicadores": [
+        "Lee y escribe la hora, media hora y cuarto de hora en el reloj y en representaciones gráficas del mismo.",
+        "Identifica y escribe la secuencia de los días, meses y años, aplicados en la resolución de problemas.",
+        "Realiza conversiones de las distintas unidades de tiempo: año, mes, semana, día, hora y minuto.",
+        "Identifica el número de días de cada mes.",
+        "Identifica y relaciona las medidas de tiempo: segundo, minuto, hora, día, semana, mes, año, quinquenio, década, siglo, etc."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Identifica los elementos del sistema monetario venezolano y realiza conversiones de unidades monetarias.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica los elementos del sistema monetario venezolano.",
+        "Realiza conversiones de unidades monetarias.",
+        "Establece relaciones entre las monedas y el papel moneda en un contexto significativo."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Usa correctamente  la regla y el compás para para trazar líneas rectas y curvas.",
+      "lapso": "",
+      "indicadores": [
+        "Usa correctamente  la regla para trazar líneas rectas."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Identifica y utiliza las escuadras para el trazado de rectas paralelas y perpendiculares.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica los tipos de escuadra.",
+        "Copia modelos de   rectas  utilizando las dos escuadras.",
+        "Traza rectas paralelas y perpendiculares utilizando las dos escuadras."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Construye y completa series numéricas regresivas con cifras hasta la unidad de mil.",
+      "lapso": "",
+      "indicadores": [
+        "Uso correctamente el compás para trazar líneas curvas."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Reconoce, traza y mide líneas rectas identificando sus elementos .",
+      "lapso": "",
+      "indicadores": [
+        "Identifica el punto dentro de una línea.",
+        "Traza líneas rectas a partir de un punto y otra línea dada.",
+        "Mide líneas rectas usando regla.",
+        "Reconoce el segmento como parte de la línea.",
+        "Identifica puntos que pertenecen y no pertenecen a una línea o segmento.",
+        "Traza figuras a partir de puntos y segmentos."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Identifica cuando una línea es curva discriminandolas de las rectas.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce la diferencia entre línea curva y línea recta.",
+        "Mide líneas curvas usando regla u otra medida no convencional."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Reconoce cuando 2 líneas son rectas y cuando perpendiculares.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica líneas rectas paralelas y perpendiculares."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Traza lìneas rectas y paralelas con distintos instrumentos.",
+      "lapso": "",
+      "indicadores": [
+        "Traza rectas paralelas y perpendiculares utilizando las dos escuadras.",
+        "Traza lìneas perpendiculares y paralelas con usando la regla y el compás."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Conoce  y traza distintos tipos de líneas, diferenciando entre poligonales abiertas y cerradas, y curvas y rectas.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce la diferencia entre línea curva y línea recta.",
+        "Reconoce las líneas poligonales abiertas y cerradas.",
+        "Traza líneas poligonales abiertas y cerradas.",
+        "Mide líneas poligonales abiertas y cerradas."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Reconoce la simetría como la correspondencia entre dos partes de una figura con respecto a un eje.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica la correspondencia que existe entre una parte y otra de una figura con respecto a un punto dado.",
+        "Reconoce la línea de simetría en una figura.",
+        "Discrimina entre una figura simétrica y otra que no lo es."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Construye ángulos usando correctamente la regla, el transportador y el compás, identificándolos y trazándolos según las instrucciones dadas de acuerdo a su clasificación.",
+      "lapso": "",
+      "indicadores": [
+        "Construye ángulos, usando reglas compás y transportador.",
+        "Construye ángulos usando el transportador.",
+        "Construye ángulos a partir de otros, usando regla y compás.",
+        "Identifica tipos de ángulos.",
+        "Dadas 2 rectas, mide el ángulo.",
+        "Traza ángulos utilizando las dos escuadras.",
+        "Mide ángulos en secciones de  una circunferencia."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Reconoce y construye los diferentes tipos de triángulos según la medida de sus lados y la amplitud de sus ángulos e identifica sus propiedades.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce los diferentes tipos de triángulo según la medida de sus lados y de acuerdo a la amplitud de sus ángulos.",
+        "Traza los diferentes tipos de triángulos según la medida de sus lados o de sus ángulos."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Reconoce cuadriláteros y sus partes.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce el cuadrilátero y sus partes.",
+        "Construye cuadriláteros, utilizando regla y compás.",
+        "Construye cuadriláteros, dada alguna propiedad."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Identifica las partes de la circunferencia (radio, diámetro y centro) y la traza haciendo uso del compás.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica las partes de la circunferencia (radio, diámetro y centro) y la traza haciendo uso del compás.",
+        "Utiliza adecuadamente las palabras: radio y centro de la circunferencia."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Identifica las partes de la circunferencia (radio, diámetro y centro) y la traza haciendo uso del compás.",
+      "lapso": "",
+      "indicadores": [
+        "Establece la relación que hay entre la circunferencia, el círculo y el centro.",
+        "Construye circunferencias que la toque la recta en al menos 1 punto."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Identifica, compara y construye cuerpos geométricos en función de caras, aristas y vértices.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce la esfera, el cilindro, el cono, el paralelepípedo, el cubo y la pirámide como cuerpos geométricos.",
+        "Identifica el número de caras, aristas y vértices, de cada uno de los cuerpos geométricos.",
+        "Construye cuerpos geométricos en cartulina, pitillos, plastilina o cualquier otro material.",
+        "Establece diferencias y semejanzas entre cuerpos geométricos en función de caras, bases, aristas y vértices.",
+        "Compara cuerpos geométricos por el número de caras.",
+        "Reconoce la diferencia entre un cuerpo geométrico y un sólido.",
+        "Formación por composición y descomposición de cuerpos geométricos partiendo de otros.",
+        "Resuelve problemas que involucren propiedades de figuras tridimensionales.",
+        "Identifica figuras bidimensionales usando secciones de los cuerpos tridimensionales.",
+        "Construye cuerpos geométricos como rotaciones de una curva en el espacio."
+      ]
+    }
+  ],
+  "4to Grado": [
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Utiliza técnicas de cálculo mental para expresar el resultado de adiciones y sustracciones, realizando una operación sencilla o combinada.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce mentalmente cada unidad.",
+        "Suma y resta de izquierda a derecha, agrupando las decenas y luego las unidades.",
+        "Suma y resta  dobles.",
+        "Suma usando dobles más  y menos uno.",
+        "Suma dos múltiplos de 10.",
+        "Reconoce los números compatibles que igualan una cantidad a un número superior terminado en 0.",
+        "Resuelve operaciones combinadas de una cifra de más de 6 términos.",
+        "Resuelve sustracciones calculando la diferencia a un entero superior separando los decimales.",
+        "Simplifica  operaciones utilizando el redondeo de términos.",
+        "Resuelve operaciones combinadas utilizando información, de dobles y triples.",
+        "Resuelve divisiones multiplicando por un número más grande y luego dividiendo."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Lee y escribe números naturales hasta la unidad de millón en números y letras letras.",
+      "lapso": "",
+      "indicadores": [
+        "Lee y escribe números naturales  hasta la unidad  de millón y decimales hasta la cienmilésima, en números.",
+        "Lee y escribe números naturales  hasta la unidad de millón y decimales hasta la cienmilésima, en letras."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Lee y escribe números naturales hasta la decena de millón en números y letras letras.",
+      "lapso": "",
+      "indicadores": [
+        "Lee y escribe números naturales  hasta la unidad  de millón y decimales hasta la cienmilésima, en números.",
+        "Lee y escribe números naturales  hasta la unidad de millón y decimales hasta la cienmilésima, en letras."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Lee y escribe números naturales  hasta la centena de millón y decimales hasta la milésima, en números y letras.",
+      "lapso": "",
+      "indicadores": [
+        "Lee y escribe números naturales  hasta la centena de millón y decimales hasta la milésima, en números.",
+        "Lee y escribe números naturales  hasta la centena de millón y decimales hasta la milésima, en letras."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Lee y escribe números naturales  hasta la centena de millar y decimales hasta la diezmilésima, en números y letras.",
+      "lapso": "",
+      "indicadores": [
+        "Lee y escribe números naturales  hasta la centena de millardo y decimales hasta la diezmilésima, en números.",
+        "Lee y escribe números naturales  hasta la centena de millardo y decimales hasta la diezmilésima, en letras."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Ordena y resuelve operaciones básicas de adición y sustracción de números naturales enteros y decimales.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve adiciones de números naturales hasta la centena de millón y decimales hasta la cienmilésima.",
+        "Ordena y resuelve sustracciones de números naturales hasta la centena de millón y decimales hasta la cienmilésima."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Ordena y resuelve multiplicaciones de números naturales y decimales de hasta seis cifras por tres cifras.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve multiplicaciones de números naturales de tres  cifras por dos cifras.",
+        "Ordena y resuelve multiplicaciones de números naturales de seis cifras por dos cifras.",
+        "Ordena y resuelve multiplicaciones de números naturales de seis  cifras por tres cifras."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Ordena y resuelve operaciones de  multiplicación y división de  números naturales.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve divisiones de números naturales de tres cifras entre una cifra."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Ordena y resuelve operaciones de  y división de  números naturales y decimales.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve operaciones de  y división de  números naturales y decimales de tres o más cifras entre dos cifras."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Razona y resuelve problemas combinados de suma, resta, multiplicación y división con números naturales y decimales.",
+      "lapso": "",
+      "indicadores": [
+        "Razona y resuelve problemas combinados de suma, resta, multiplicación y división, con números naturales y decimales.",
+        "Relaciona el resultado obtenido con las preguntas planteadas en el problema.",
+        "Razona y resuelve de lógica seleccionando las estrategias de cálculo adecuadas."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Construye y completa series gráficas discriminando figuras y colores.",
+      "lapso": "",
+      "indicadores": [
+        "Construye y completa series gráficas discriminando color.",
+        "Construye y completa series gráficas discriminando formas."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Descubre y expresa patrones al completar y construir series numéricas progresivas.",
+      "lapso": "",
+      "indicadores": [
+        "Descubre y expresa el patrón de series numéricas progresivas.",
+        "Construye series numéricas progresivas."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Descubre y expresa patrones al completar y construir series numéricas regresivas.",
+      "lapso": "",
+      "indicadores": [
+        "Descubre y expresa el patrón de series numéricas regresivas.",
+        "Construye series numéricas regresivas."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Descubre y expresa patrones al completar y construir series numéricas alternas.",
+      "lapso": "",
+      "indicadores": [
+        "Descubre y expresa el patrón de series numéricas alternas.",
+        "Construye series numéricas alternas."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce el valor que representa un dígito de acuerdo a la posición que ocupe en un número.",
+      "lapso": "1er lapso",
+      "indicadores": [
+        "Ubica los números naturales en el cartel de valores.",
+        "Ubica los números decimales en el cartel de valores.",
+        "Identifica y diferencia el valor absoluto de los dígitos.",
+        "Identifica y diferencia el valor relativo de los dígitos.",
+        "Resuelve equivalencias en los valores de posición."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Identifica la parte entera y la parte decimal de un número que comprenda desde la centena de millón hasta la diezmilésima.",
+      "lapso": "1er lapso",
+      "indicadores": [
+        "Identifica la parte entera  de un número hasta la centena de millón.",
+        "Identifica la parte  decimal de un número hasta la diezmilésima."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Identifica la parte entera y la parte decimal de un número que comprenda desde la centena de millardo hasta la diezmilésima.",
+      "lapso": "1er lapso",
+      "indicadores": [
+        "Identifica la parte entera  de un número hasta la centena de millardo.",
+        "Identifica la parte  decimal de un número hasta la diezmilésima."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Ubica en la recta numérica números enteros  y decimales.",
+      "lapso": "1er lapso",
+      "indicadores": [
+        "Ubica en la recta numérica números enteros",
+        "Ubica en la recta numérica números decimales."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Compone y descompone números  naturales y decimales según el valor posicional de sus cifras.",
+      "lapso": "1er lapso",
+      "indicadores": [
+        "Compone números naturales según el valor posicional de sus cifras.",
+        "Compone números decimales  según el valor posicional de sus cifras.",
+        "Descompone números naturales según el valor posicional de sus cifras.",
+        "Descompone números decimales según el valor posicional de sus cifras."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Ordena los números naturales  y decimales  utilizando correctamente los signos \"mayor que\", \"menor que\" e \"igual que\".",
+      "lapso": "1er lapso",
+      "indicadores": [
+        "Ordena de menor a mayor los números naturales y decimales.",
+        "Ordena de mayor a menor los números naturales y decimales.",
+        "Utiliza correctamente los signos \"mayor que\", \"menor que\" e \"igual que\"."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce y escribe los números pares e impares.",
+      "lapso": "1er lapso",
+      "indicadores": [
+        "Reconoce y escribe números impares.",
+        "Reconoce y escribe números pares."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Discrimina números primos y compuestos.",
+      "lapso": "1er lapso",
+      "indicadores": [
+        "Reconoce los números primos y sus características.",
+        "Identifica números compuestos."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Identifica y escribe los símbolos y valores del sistema de numeración romano.",
+      "lapso": "1er lapso",
+      "indicadores": [
+        "Identifica los símbolos básicos del sistema de numeración romano.",
+        "Transforma números naturales en números romanos.",
+        "Transforma números romanos en números naturales.",
+        "Escribe números romanos utilizando los símbolos y las reglas de adición y sustracción.",
+        "Escribe en letras números romanos utilizando los símbolos y las reglas."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Conoce el concepto de adición e identifica sus elementos y signo.",
+      "lapso": "1er lapso",
+      "indicadores": [
+        "Define qué es la adición.",
+        "Reconoce los elementos y signo de la adición: sumandos, suma y más."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Identifica y aplica las propiedades de la adición de números naturales y decimales: conmutativa, asociativa y elemento neutro.",
+      "lapso": "1er lapso",
+      "indicadores": [
+        "Identifica y aplica la propiedad conmutativa a la adición de números naturales y decimales.",
+        "Identifica y aplica la propiedad asociativa a la adición de números naturales y decimales.",
+        "Utiliza el elemento neutro a la adición de números naturales y decimales."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Conoce el concepto de sustracción  e identifica sus elementos y signo.",
+      "lapso": "1er lapso",
+      "indicadores": [
+        "Define qué es la sustracción.",
+        "Reconoce los elementos y signo de la sustracción: minuendo, sustraendo, diferencia o resta, menos."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Conoce el concepto de multiplicación e identifica sus elementos y signo.",
+      "lapso": "1er lapso",
+      "indicadores": [
+        "Define qué es la multiplicación.",
+        "Identifica sus elementos y signo: factores, producto y por."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Identifica y aplica las propiedades conmutativa, asociativa, distributiva y elemento neutro de la multiplicación de números naturales y decimales para facilitar los cálculos.",
+      "lapso": "1er lapso",
+      "indicadores": [
+        "Identifica y aplica la propiedad conmutativa de la multiplicación.",
+        "Identifica y aplica la propiedad asociativa de la multiplicación.",
+        "Identifica y aplica la propiedad distributiva de la multiplicación.",
+        "Identifica y aplica el elemento neutro de la multiplicación."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Conoce el concepto de división, identifica los tipos, sus elementos y signo.",
+      "lapso": "2do lapso",
+      "indicadores": [
+        "Define qué es una división.",
+        "Define los tipos de división: exacta e inexacta.",
+        "Identifica los elementos y signos de las divisiones: dividendo, divisor, cociente, resto y entre."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Calcula el cociente y el resto de divisiones exactas e inexactas en las que el dividendo es un número natural y/o decimal de siete cifras y el divisor es un número natural y/o decimal de dos cifras.",
+      "lapso": "2do lapso",
+      "indicadores": [
+        "Calcula el cociente y el resto de divisiones exactas e inexactas en las que el dividendo es un número natural de siete cifras y el divisor es un número natural de dos cifras.",
+        "Calcula el cociente y el resto de divisiones exactas e inexactas en las que el dividendo es un número natural o decimal de siete cifras y el divisor es un número natural de dos cifras.",
+        "Calcula el cociente y el resto de divisiones exactas e inexactas en las que el dividendo es un número natural de siete cifras y el divisor es un número natural o decimal de dos cifras.",
+        "Calcula el cociente y el resto de divisiones exactas e inexactas en las que el dividendo es un número natural o decimal de siete cifras y el divisor es un número natural o decimal de dos cifras."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Determina los múltiplos de cualquier número natural.",
+      "lapso": "2do lapso",
+      "indicadores": [
+        "Determina los múltiplos de cualquier número natural.",
+        "Utiliza la expresión \"es múltiplo de\" al relacionar dos números naturales."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Determina los divisores de cualquier número natural aplicando criterios de divisibilidad para identificar  los divisores de un número natural discriminando entre primos y compuestos.",
+      "lapso": "2do lapso",
+      "indicadores": [
+        "Determina los divisores de cualquier número natural.",
+        "Utiliza la expresión \"es divisor de\" al relacionar dos números naturales.",
+        "Reconoce los números primos y sus características.",
+        "Identifica números compuestos.",
+        "Conoce criterios de divisibilidad de 2, 3, 5, 10."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Representa conjuntos de elementos y establece relaciones de pertenencia.",
+      "lapso": "3er lapso",
+      "indicadores": [
+        "Representa conjuntos utilizando diagramas, llaves  y símbolos.",
+        "Establece relaciones de pertenencia con sus elementos."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Organiza  y representa datos, manejando el término frecuencia en tablas y gràficos de puntos, barras y pictogramas",
+      "lapso": "3er lapso",
+      "indicadores": [
+        "Recolecta y organiza datos en tablas de  frecuencia.",
+        "Representa en gráficos de barra y pictogramas  la información estadística."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Interpreta y saca conclusiones en forma oral y escrita sobre la información que proporcionan tablas, diagramas y gráficos estadísticos.",
+      "lapso": "3er lapso",
+      "indicadores": [
+        "Respondiendo preguntas como ¿cuál es el dato más frecuente, menos frecuente o tan frecuente como? a partir de la información de tablas y gráficos."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Establece la probabilidad de un evento a partir de comparaciones de casos de la vida cotidiana. utilizando el vocabulario apropiado.",
+      "lapso": "3er lapso",
+      "indicadores": [
+        "Establece comparaciones utilizando el vocabulario más probable, menos probable e igual de probable.",
+        "Identifica lan probabilidad de un suceso según las afirmaciones: seguro, probable, improbable e imposible."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Define y reconoce la fracción y sus elementos identificando fracciones propias e impropias en planteamientos concretos.",
+      "lapso": "2do lapso",
+      "indicadores": [
+        "Reconoce y define el numerador como elemento de la fracción.",
+        "Define y reconoce el denominador como elemento de la fracción.",
+        "clasifica fracciones propias e impropias.",
+        "Grafica fracciones propias e impropias.",
+        "Transforma fracciones impropias a números mixtos.",
+        "Expresa números mixtos a partir de fracciones impropias."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Identifica y determina fracciones equivalentes en un conjunto de fracciones dadas.",
+      "lapso": "2do lapso",
+      "indicadores": [
+        "Identifica fracciones equivalentes en un conjunto de fracciones dadas.",
+        "Determina fracciones equivalentes en un conjunto de fracciones dadas.",
+        "Amplifica fracciones,  a partir de una fracción dada.",
+        "Simplifica fracciones,  a partir de una fracción dada."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Suma y resta  de fracciones con igual y diferente  denominador .",
+      "lapso": "2do lapso",
+      "indicadores": [
+        "Suma  fracciones con igual denominador.",
+        "Suma  fracciones con diferente denominador.",
+        "Resta fracciones con igual denominador.",
+        "Resta fracciones con diferente denominador."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Interpreta y resuelve operaciones de multiplicación de fracciones.",
+      "lapso": "2do lapso",
+      "indicadores": [
+        "Interpreta y resuelve operaciones de multiplicación de fracciones."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Razona y resuelve problemas utilizando fracciones, propias e impropias.",
+      "lapso": "2do lapso",
+      "indicadores": [
+        "Resuelve problemas de operaciones combinadas con fracciones propias.",
+        "Resuelve problemas de operaciones combinadas con fracciones impropias y números mixtos."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Realiza conversiones y equivalencias de las unidades de medidas de longitud.",
+      "lapso": "3er lapso",
+      "indicadores": [
+        "Busca equivalencias de los múltiplos y submúltiplos con respecto al metro.",
+        "Realiza conversiones de la medida de longitud."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Realiza conversiones y equivalencias de las unidades de medidas de masa.",
+      "lapso": "3er lapso",
+      "indicadores": [
+        "Busca equivalencias de los múltiplos y submúltiplos con respecto al gramo.",
+        "Realiza conversiones de la medida de masa."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Realiza conversiones y equivalencias de las unidades de medidas de capacidad.",
+      "lapso": "3er lapso",
+      "indicadores": [
+        "Busca equivalencias de los múltiplos y submúltiplos con respecto al litro.",
+        "Realiza conversiones de la medida de capacidad."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Identifica y relaciona las medidas de tiempo: segundo, minuto, hora, día, semana, mes, año, quinquenio, década, siglo, etc.",
+      "lapso": "3er lapso",
+      "indicadores": [
+        "Identifica y relaciona las medidas de tiempo: segundo, minuto, hora, día, semana, mes, año, quinquenio, década, siglo, etc."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Identifica y utiliza las escuadras para el trazado de rectas paralelas y perpendiculares.",
+      "lapso": "I LAPSO",
+      "indicadores": [
+        "Identifica los tipos de escuadra.",
+        "Traza rectas paralelas y perpendiculares utilizando las dos escuadras.",
+        "Traza ángulos utilizando las escuadras."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Utiliza el transportador correctamente para trazar y medir ángulos de manera precisa.",
+      "lapso": "",
+      "indicadores": [
+        "Traza ángulos con el transportador",
+        "Mide ángulos con el transportador.",
+        "Reconoce la utilidad de los transportadores de de forma circular."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Identifica y traza segmentos, semirrectas y rectas y los diferencia entre sí.",
+      "lapso": "",
+      "indicadores": [
+        "Diferencia las semirrectas, rectas y  segmentos.",
+        "Traza segmentos, semirrectas y rectas con sus elementos correspondientes y los diferencia entre sí.",
+        "Traza e identifica rectas paralelas y perpendiculares."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Traza y denota los distintos tipos de ángulos: agudos, rectos y obtusos.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica los distintos tipos de ángulos: agudos, rectos y obtusos.",
+        "Traza ángulos utilizando el transportador."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Reconoce y traza la bisectriz de un ángulo.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce y traza la bisectriz de un ángulo."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Reconoce diferentes tipos de triángulos según la medida de sus lados y la amplitud de sus ángulos e identifica sus propiedades.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce los diferentes tipos de triángulo según la medida de sus lados.",
+        "Reconoce los diferentes tipos de triángulos según la medida de sus ángulos."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Construye diferentes tipos de triángulos según la medida de sus lados y la amplitud de sus ángulos.",
+      "lapso": "",
+      "indicadores": [
+        "Traza los diferentes tipos de triángulos según la medida de sus lados.",
+        "Traza los diferentes tipos de triángulos a partir de un lado y dos ángulos."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Traza las mediatrices de los lados de un triángulo.",
+      "lapso": "",
+      "indicadores": [
+        "Traza las mediatrices de los lados de un triángulo."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Reconoce y aplica las propiedades de los triángulos según sus ángulos y lados,  para la resolución de ejercicios concretos.",
+      "lapso": "",
+      "indicadores": [
+        "Conoce que la suma de los ángulos internos de todo triángulo es igual a 180 grados.",
+        "Identifica que la longitud de un lado del triángulo será menos que la suma de los otros dos lados."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Identifica y construye paralelogramos, a partir de la medida de sus lados o ángulos, utilizando correctamente los instrumentos geométricos.",
+      "lapso": "2do",
+      "indicadores": [
+        "Identifica los diferentes tipos de paralelogramos.",
+        "Construye paralelogramos atendiendo a condiciones dadas. (cuadrados, rectángulos, rombos y romboides)"
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Define, identifica, clasifica y traza polígonos a partir del  número  y medida de los lados.",
+      "lapso": "",
+      "indicadores": [
+        "Define qué es un polígono.",
+        "Identifica los elementos de los polígonos: lados, ángulos internos, vértices, diagonales.",
+        "Clasifica los polígonos de acuerdo al número de lados.",
+        "Clasifica los polígonos en regulares e irregulares.",
+        "Traza polígonos regulares de acuerdo al número de lados dados."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Identifica y calcula el perímetro de distintos polígonos.",
+      "lapso": "",
+      "indicadores": [
+        "Calcula el perímetro de distintos polígonos según la medida de sus lados."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Cálcula el área de distintos polígonos a partir de la construcción de fórmulas basadas en unidades del cálculo del plano.",
+      "lapso": "",
+      "indicadores": [
+        "Construye la fórmula del área del triángulo, cuadrado y rectángulo para figuras dadas.",
+        "Calcula el área de figuras por composición de triángulos, cuadrados y rectángulos."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Traza circunferencias atendiendo a las medidas de radio y diámetro.",
+      "lapso": "3er lapso",
+      "indicadores": [
+        "Diferencia el círculo de la circunferencia.",
+        "Traza circunferencias atendiendo a las medidas de radio y diámetro.",
+        "Construye circunferencias con regla y compás con un radio dado.",
+        "Identifica las rectas que tocan una circunferencia (tangente y secante).",
+        "Establece la relación que hay entre la circunferencia, el círculo y el centro."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Identifica y calcula el perímetro de la circunferencia.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce el número  π como la relación entre el perímetro de la circunferencia y su diámetro."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Cálcula el área de distintos polígonos a partir de la construcción de fórmulas basadas en unidades del cálculo del plano.",
+      "lapso": "",
+      "indicadores": [
+        "Calcula el perímetro de la circunferencia.",
+        "Calcula el área de del círculo."
+      ]
+    }
+  ],
+  "5to Grado": [
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Utiliza técnicas de cálculo mental para resolver operaciones combinadas de suma, resta, multiplicación y división.",
+      "lapso": "",
+      "indicadores": [
+        "Suma y resta de izquierda a derecha, agrupando centenas, decenas y luego las unidades.",
+        "Reconoce los números compatibles que igualan una cantidad a un número superior terminado en 0.",
+        "Resuelve operaciones combinadas de una cifra de más de 6 términos.",
+        "Resuelve sustracciones calculando la diferencia a un entero superior separando los decimales.",
+        "Simplifica  operaciones utilizando el redondeo de términos.",
+        "Resuelve operaciones combinadas utilizando información, de dobles y triples.",
+        "Resuelve divisiones multiplicando por un número más grande y luego dividiendo."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Lee y escribe números naturales hasta la centena de billón y decimales hasta la cienmilésima, en números y letras.",
+      "lapso": "",
+      "indicadores": [
+        "Lee y escribe números naturales  hasta la centena de billón y decimales hasta la cienmilésima, en números.",
+        "Lee y escribe números naturales  hasta la centena de billón y decimales hasta la cienmilésima, en letras."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Lee y escribe números naturales hasta la centena de billón y decimales hasta la millonésima en números y letras.",
+      "lapso": "",
+      "indicadores": [
+        "Lee y escribe números naturales  hasta la centena de billón y decimales hasta la millonésima en números.",
+        "Lee y escribe números naturales  hasta la centena de billón y decimales hasta la millonésima, en letras."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Ordena y resuelve adiciones de números naturales hasta la centena de billón y decimales hasta la cienmilésima.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve adiciones de números naturales hasta la centena de billón.",
+        "Ordena y resuelve adiciones de números decimales hasta la cienmilésima."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Ordena y resuelve adiciones de números naturales hasta la centena de billón y decimales hasta la millonésima.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve adiciones de números naturales hasta la centena de billón.",
+        "Ordena y resuelve adiciones de números decimales hasta la millonésima."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Ordena y resuelve sustracciones de números naturales hasta la centena de billón y decimales hasta la cienmilésima.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve sustracciones de números naturales hasta la centena de billón.",
+        "Ordena y resuelve sustracciones de números decimales hasta la cienmilésima."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Ordena y resuelve sustracciones de números naturales hasta la centena de billón y decimales hasta la millonésima.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve sustracciones de números naturales hasta la centena de billón.",
+        "Ordena y resuelve sustracciones de números decimales hasta la millonésima."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Ordena y resuelve multiplicaciones de números naturales y decimales de siete cifras por tres cifras.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve multiplicaciones de números naturales de siete cifras por tres cifras.",
+        "Ordena y resuelve multiplicaciones de números naturales y decimales de siete cifras por tres cifras."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Ordena y resuelve multiplicaciones de números naturales y decimales de ocho cifras por cuatro cifras.",
+      "lapso": "",
+      "indicadores": [
+        "Ordena y resuelve multiplicaciones de números naturales de ocho cifras por cuatro cifras.",
+        "Ordena y resuelve multiplicaciones de números naturales y decimales de ocho cifras por cuatro cifras."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Resuelve operaciones combinadas de adición, sustracción, multiplicación, división y fracciones.",
+      "lapso": "",
+      "indicadores": [
+        "Resuelve operaciones combinadas de adición, sustracción, multiplicación, división y fracciones."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Resuelve operaciones combinadas de adición, sustracción, multiplicación, división, fracciones y potencias.",
+      "lapso": "",
+      "indicadores": [
+        "Resuelve operaciones combinadas de adición, sustracción, multiplicación, división, fracciones y potencias."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Resuelve operaciones combinadas de adición y sustracción con signos de agrupación.",
+      "lapso": "",
+      "indicadores": [
+        "Resuelve operaciones combinadas de adición y sustracción con signos de agrupación."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Razona y resuelve problemas combinados de suma, resta, multiplicación y división con números naturales y decimales.",
+      "lapso": "",
+      "indicadores": [
+        "Razona y resuelve problemas combinados de suma, resta, multiplicación y división con números naturales y decimales.",
+        "Relaciona el resultado obtenido con las preguntas planteadas en el problema."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Razona y resuelve problemas combinados de suma, resta, multiplicación, división, fracciones, potencias y signos de agrupación, con números naturales y decimales.",
+      "lapso": "",
+      "indicadores": [
+        "Razona y resuelve problemas combinados de suma, resta, multiplicación, división, fracciones, potencias y signos de agrupación, con números naturales y decimales.",
+        "Relaciona el resultado obtenido con las preguntas planteadas en el problema."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Razona y resuelve de lógica seleccionando las estrategias de cálculo adecuadas.",
+      "lapso": "",
+      "indicadores": [
+        "Razona y resuelve de lógica seleccionando las estrategias de cálculo adecuadas.",
+        "Relaciona el resultado obtenido con las preguntas planteadas en el problema."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Construye y completa series gráficas discriminando figuras y colores.",
+      "lapso": "",
+      "indicadores": [
+        "Construye y completa series gráficas discriminando color.",
+        "Construye y completa series gráficas discriminando formas."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Descubre y expresa patrones al completar y construir series numéricas progresivas.",
+      "lapso": "",
+      "indicadores": [
+        "Descubre y expresa el patrón de series numéricas progresivas.",
+        "Construye series numéricas progresivas."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Descubre y expresa patrones al completar y construir series numéricas regresivas.",
+      "lapso": "",
+      "indicadores": [
+        "Descubre y expresa el patrón de series numéricas regresivas.",
+        "Construye series numéricas regresivas."
+      ]
+    },
+    {
+      "categoria": "RUTINAS",
+      "competencia": "Descubre y expresa patrones al completar y construir series numéricas alternas.",
+      "lapso": "",
+      "indicadores": [
+        "Descubre y expresa el patrón de series numéricas alternas.",
+        "Construye series numéricas alternas."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce el valor posicional de números naturales hasta la centena de millón y decimales hasta la cienmilésima.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce el valor posicional de números naturales y decimales.",
+        "Usa adecuadamente equivalencias entre los distintos órdenes de unidades de un número (300U= 3C=30D).",
+        "Compone y descompone números decimales utilizando el principio del valor posicional."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce el valor posicional de números naturales hasta la centena de billón y decimales hasta la millonésima.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce el valor posicional de números naturales y decimales.",
+        "Usa adecuadamente equivalencias entre los distintos órdenes de unidades de un número (300U= 3C=30D).",
+        "Compone y descompone números decimales utilizando el principio del valor posicional."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Ubica en la recta numérica números enteros  y decimales.",
+      "lapso": "",
+      "indicadores": [
+        "Ubica en la recta numérica números enteros.",
+        "Ubica en la recta numérica números decimales."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Redondea y aproxima números naturales y decimales al lugar que se requiera, utilizando estrategias de cálculo mental.",
+      "lapso": "",
+      "indicadores": [
+        "Redondea números naturales y decimales al lugar que se requiera utilizando estrategias mentales.",
+        "Compara y ordena números naturales y decimales."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Calcula el cociente y el resto de divisiones exactas e inexactas en las que el dividendo es un número natural y/o decimal de siete cifras y el divisor es un número natural y/o decimal de dos cifras, comprobando su resultado.",
+      "lapso": "",
+      "indicadores": [
+        "Calcula el cociente y el resto de divisiones exactas e inexactas en las que el dividendo es un número natural de siete cifras y el divisor es un número natural de dos cifras.",
+        "Calcula el cociente y el resto de divisiones exactas e inexactas en las que el dividendo es un número natural o decimal de siete cifras y el divisor es un número natural de dos cifras.",
+        "Calcula el cociente y el resto de divisiones exactas e inexactas en las que el dividendo es un número natural de siete cifras y el divisor es un número natural o decimal de dos cifras.",
+        "Calcula el cociente y el resto de divisiones exactas e inexactas en las que el dividendo es un número natural o decimal de siete cifras y el divisor es un número natural o decimal de dos cifras.",
+        "Calcula el cociente de divisiones en las que el dividendo es menor que el divisor.",
+        "Comprueba el resultado de divisiones exactas.",
+        "Comprueba el resultado de divisiones inexactas."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Identifica y aplica las propiedades conmutativa, asociativa y elemento neutro, al resolver adiciones.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica y aplica la propiedad conmutativa al resolver adiciones.",
+        "Identifica y aplica la propiedad asociativa al resolver adiciones.",
+        "Identifica y aplica la propiedad elemento neutro al resolver adiciones."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Identifica y aplica las propiedades conmutativa, asociativa, distributiva, elemento neutro y factor cero, al resolver multiplicaciones.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica y aplica la propiedad conmutativa al resolver multiplicaciones.",
+        "Identifica y aplica la propiedad asociativa al resolver multiplicaciones.",
+        "Identifica y aplica la propiedad distributiva al resolver multiplicaciones.",
+        "Identifica y aplica la propiedad elemento neutro al resolver multiplicaciones.",
+        "Identifica y aplica la propiedad factor cero al resolver multiplicaciones."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Resuelve multiplicaciones  de un número natural por la unidad seguida de ceros.",
+      "lapso": "",
+      "indicadores": [
+        "Resuelve multiplicaciones  de un número natural por la unidad seguida de ceros."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Resuelve divisiones  de un número natural por la unidad seguida de ceros.",
+      "lapso": "",
+      "indicadores": [
+        "Resuelve divisiones  de un número natural por la unidad seguida de ceros."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Identifica números primos y compuestos.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica números primos y compuestos.",
+        "Aplica criterios de divisibilidad al descomponer un número."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Calcula los múltiplos de un número y los descompone en sus factores primos aplicando los criterios de divisibilidad.",
+      "lapso": "",
+      "indicadores": [
+        "Determina los múltiplos de dos o tres números."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Aplica criterios de divisibilidad para identificar  los divisores de un número natural discriminando entre primos y compuestos.",
+      "lapso": "",
+      "indicadores": [
+        "Determina los divisores de dos o tres números aplicando los criterios de divisibilidad",
+        "Descompone números compuestos en factores primos."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Calcula el mínimo común múltiplo entre dos o más números naturales.",
+      "lapso": "",
+      "indicadores": [
+        "Selecciona el menor de los múltiplos comunes, es decir, calcula el mínimo común múltiplo.",
+        "Comprueba que el mínimo común múltiplo de varios números es divisible por cada uno de ellos.",
+        "Resuelve problemas calculando el mínimo común múltiplo de dos o más divisores."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Calcula  M.C.D. de dos o más números.",
+      "lapso": "",
+      "indicadores": [
+        "Calcula el M.C.D. entre dos o más números.",
+        "Resuelve problemas calculando el M.C.D."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Recolecta y organiza datos, manejando el término \"frecuencia\" en tablas de datos y  realizando gráficos de líneas y barras. para analizar la información dada.",
+      "lapso": "",
+      "indicadores": [
+        "Recolecta y organiza datos, manejando el término \"frecuencia\" en tablas y datos.",
+        "Describe, interpreta y saca conclusiones en forma oral y escrita sobre la información que proporcionan tablas, diagramas y gráficos sencillos sobre situaciones familiares del entorno."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Calcula la media aritmética, moda y mediana de datos ordenados.",
+      "lapso": "",
+      "indicadores": [
+        "Calcula medidas de tendencia central de datos ordenados.",
+        "Determina la probabilidad de un suceso.",
+        "Calcula la media aritmética de datos ordenados.",
+        "Calcula la moda de datos ordenados.",
+        "Calcula la mediana de datos ordenados."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Determina la probabilidad de un suceso, discriminando los tipos de casos.",
+      "lapso": "",
+      "indicadores": [
+        "Conoce la diferencia entre un suceso cualitativo y cuantitativo",
+        "Discrimina casos favorables de casos posibles",
+        "Calcula la probabilidad del suceso"
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Representa, escribe y establece comparaciones entre fracciones.",
+      "lapso": "",
+      "indicadores": [
+        "Representa las fracciones en forma gráfica, las lee y las escribe.",
+        "Ubica las fracciones en la recta numérica.",
+        "Transforma números mixtos en fracciones y viceversa.",
+        "Establece comparaciones entre fracciones utilizando la relación \"mayor que\", \"menor que\", \"igual que\"."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Determina fracciones equivalentes, \npropias, impropias y mixtas.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica y calcula fracciones equivalentes.",
+        "Identifica fracciones irreducibles a través de la simplificación."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Interpreta y resuelve operaciones de adición de fracciones de igual denominador.",
+      "lapso": "",
+      "indicadores": [
+        "Interpreta y resuelve operaciones de adición de fracciones de igual denominador."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Interpreta y resuelve operaciones de adición de fracciones de diferente denominador.",
+      "lapso": "",
+      "indicadores": [
+        "Interpreta y resuelve operaciones de adición de fracciones de diferente denominador."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Interpreta y resuelve operaciones de sustracción de fracciones de igual denominador.",
+      "lapso": "",
+      "indicadores": [
+        "Interpreta y resuelve operaciones de sustracción de fracciones de igual denominador."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Interpreta y resuelve operaciones de sustracción de fracciones de diferente denominador.",
+      "lapso": "",
+      "indicadores": [
+        "Interpreta y resuelve operaciones de sustracción de fracciones de diferente denominador."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Interpreta y resuelve operaciones combinadas de adición y sustracción de fracciones con igual denominador.",
+      "lapso": "",
+      "indicadores": [
+        "Interpreta y resuelve operaciones combinadas de adición y sustracción de fracciones con igual denominador."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Interpreta y resuelve operaciones combinadas de adición y sustracción de fracciones con diferente denominador.",
+      "lapso": "",
+      "indicadores": [
+        "Interpreta y resuelve operaciones combinadas de adición y sustracción de fracciones con diferente denominador."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Interpreta y resuelve operaciones de multiplicación de fracciones.",
+      "lapso": "",
+      "indicadores": [
+        "Interpreta y resuelve operaciones de multiplicación de fracciones."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Interpreta y resuelve operaciones de división de fracciones.",
+      "lapso": "",
+      "indicadores": [
+        "Interpreta y resuelve operaciones de división de fracciones."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Interpreta y resuelve operaciones combinadas de multiplicación y división de fracciones.",
+      "lapso": "",
+      "indicadores": [
+        "Interpreta y resuelve operaciones combinadas de multiplicación y división de fracciones."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Razona y resuelve problemas utilizando fracciones.",
+      "lapso": "",
+      "indicadores": [
+        "Razona y resuelve problemas con adición de fracciones.",
+        "Razona y resuelve problemas con sustracción de fracciones.",
+        "Razona y resuelve problemas con multiplicación de fracciones.",
+        "Razona y resuelve problemas con división de fracciones.",
+        "Razona y resuelve problemas con operaciones de fracciones combinadas."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Utiliza la noción de proporcionalidad para resolver operaciones y problemas.",
+      "lapso": "",
+      "indicadores": [
+        "Resuelve ejercicios de proporcionalidad a través de tablas.",
+        "Resuelve operaciones y problemas de reglas de tres directas."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Interpreta, escribe, calcula y resuelve problemas de porcentajes.",
+      "lapso": "",
+      "indicadores": [
+        "Calcula el tanto por ciento de un número.",
+        "Realiza conversiones de porcentajes a decimales y fracciones.",
+        "Resuelve problemas aplicando las nociones de porcentajes."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Lee, escribe e interpreta los elementos de una potencia.",
+      "lapso": "",
+      "indicadores": [
+        "Lee, escribe e interpreta los elementos de una potencia."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Utiliza la potencia para expresar un número en forma polinómica.",
+      "lapso": "",
+      "indicadores": [
+        "Utiliza la potencia para expresar un número en forma polinómica.",
+        "Usa la potenciación para simplificar la escritura de números terminados en cero."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce, relaciona y realiza conversiones de medidas de longitud.",
+      "lapso": "",
+      "indicadores": [
+        "Resuelve problemas de medidas de longitud.",
+        "Realiza conversiones de medidas de longitud."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce, relaciona y realiza conversiones de medidas de peso.",
+      "lapso": "",
+      "indicadores": [
+        "Resuelve problemas de medidas de peso.",
+        "Realiza conversiones de medidas de peso."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce, relaciona y realiza conversiones de medidas de capacidad.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce el barril como medida de capacidad de uso corriente en las actividades económicas del país.",
+        "Resuelve problemas de medidas de capacidad.",
+        "Realiza conversiones de medidas de capacidad."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Relaciona la unidad monetaria nacional con algunas unidades extranjeras, tanto en algoritmos simples como en situaciones cotidianas.",
+      "lapso": "",
+      "indicadores": [
+        "Realiza conversiones de la moneda nacional con otras extranjeras.",
+        "Resuelve problemas relacionados con sistemas monetarios."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Construye e intersecta diversos tipos de rectas aplicando técnicas de la geometría.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica  segmentos, semirrectas y rectas con sus elementos correspondientes y los diferencia entre sí.",
+        "Realiza el trazado de rectas utilizando correctamente las dos escuadras.",
+        "Traza e identifica rectas paralelas y perpendiculares.",
+        "Traza rectas paralelas y perpendiculares para que cumplan el teorema de Thales.",
+        "Traza rectas paralelas y perpendiculares para que cumplan el teorema de Pitágoras."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Identifica y dibuja los elementos de la circunferencia estableciendo relación entre ellos.",
+      "lapso": "",
+      "indicadores": [
+        "Define y dibuja una circunferencia, círculo, radio, cuerda y arco.",
+        "Identifica, define y construye segmentos circulares, sectores circulares y coronas circulares.",
+        "Identifica y construye ángulos al centro de la circunferencia.",
+        "Resuelve problemas que involucren circunferencia y recta."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Identifica y calcula el perímetro de la circunferencia.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce el número  π como la relación entre el perímetro de la circunferencia y su diámetro.",
+        "Calcula el perímetro de la circunferencia"
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Reconoce el círculo y sus elementos, calculando su área.",
+      "lapso": "",
+      "indicadores": [
+        "Cálcula el área del círculo a partir del diámetro o radio.",
+        "Identifica los elementos del círcuilo: segmento circular, corona circular y sector circular.",
+        "Cálcula el área de los elementos del círculo."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Reconoce diferentes tipos de triángulos según la medida de sus lados y la amplitud de sus ángulos e identifica sus propiedades.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce los diferentes tipos de triángulo según la medida de sus lados.",
+        "Reconoce los diferentes tipos de triángulos según la medida de sus ángulos."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Construye diferentes tipos de triángulos según la medida de sus lados y la amplitud de sus ángulos.",
+      "lapso": "",
+      "indicadores": [
+        "Traza los diferentes tipos de triángulos según la medida de sus lados.",
+        "Traza los diferentes tipos de triángulos a partir de un lado y dos ángulos."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Reconoce las propiedades de los triángulos y las utiliza para la resolución de planteamientos concretos.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica la propiedad de la longitud de los lados de un triángulo.",
+        "Identifica la propiedad de la suma de los ángulos internos de un triángulo."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Traza las mediatrices de los lados de un triángulo.",
+      "lapso": "",
+      "indicadores": [
+        "Traza las mediatrices de los lados de un triángulo."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Identifica la altura de un triángulo y traza el ortocentro de cada uno de ellos.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica la altura de un triángulo según la clasificación por ángulos.",
+        "Traza el ortocentro de distintos tipos de triángulos."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Identifica y construye paralelogramos, a partir de la medida de sus lados o ángulos, utilizando correctamente los instrumentos geométricos.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica los diferentes tipos de paralelogramos.",
+        "Construye paralelogramos atendiendo a condiciones dadas: (cuadrados, rectángulos, rombos y romboides)."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Define e identifica los polígonos y sus elementos, los clasifica y los inscribe en una circunferencia.",
+      "lapso": "",
+      "indicadores": [
+        "Define qué es un polígono.",
+        "Identifica los elementos de los polígonos: lados, ángulos internos, vértices, diagonales.",
+        "Clasifica los polígonos de acuerdo al número de lados.",
+        "Clasifica los polígonos en regulares e irregulares.",
+        "Clasifica los polígonos cóncavos y convexos."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Traza polígono regulares según el número de lados dentro y fuera de la circunferencia.",
+      "lapso": "",
+      "indicadores": [
+        "Traza polígonos regulares según el número de lados.",
+        "Inscribe polígonos regulares en una circunferencia."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Calcula áreas de figuras planas y reconoce el metro cuadrado como unidad de medida de superficie.",
+      "lapso": "",
+      "indicadores": [
+        "Define el m² como unidad de medida de superficie y realiza conversiones de la misma.",
+        "Calcula el área de figuras conocidas (cuadrado, rectángulo, triángulo y circunferencia)"
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Identifica y calcula el perímetro de distintos polígonos.",
+      "lapso": "",
+      "indicadores": [
+        "Calcula el perímetro de distintos polígonos según la medida de sus lados."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Cálcula el área de distintos polígonos a partir de la construcción de fórmulas basadas en unidades del cálculo del plano.",
+      "lapso": "",
+      "indicadores": [
+        "Construye la fórmula del área del triángulo, cuadrado y rectángulo para figuras dadas.",
+        "Calcula el área de figuras por composición de triángulos, cuadrados y rectángulos."
+      ]
+    }
+  ],
+  "6to Grado": [
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Comprueba las propiedades de la suma ( conmutativa, asociativa y elemento neutro) y de la multiplicación: (conmutativa, asociativa, distributiva, elemento neutro y factor cero), entendiendo su uso para simplificar el entendimiento de problemas.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica y aplica la propiedad conmutativa al resolver adiciones.",
+        "Identifica y aplica la propiedad asociativa al resolver adiciones.",
+        "Identifica y aplica la propiedad elemento neutro al resolver adiciones.",
+        "Identifica y aplica la propiedad conmutativa al resolver multiplicaciones.",
+        "Identifica y aplica la propiedad asociativa al resolver multiplicaciones.",
+        "Identifica y aplica la propiedad distributiva al resolver multiplicaciones.",
+        "Identifica y aplica la propiedad elemento neutro al resolver multiplicaciones.",
+        "Identifica y aplica la propiedad factor cero al resolver multiplicaciones."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Recolecta y organiza datos, manejando el término \"frecuencia\" en tablas de datos y  realizando gráficos de líneas y barras. para analizar la información dada.",
+      "lapso": "",
+      "indicadores": [
+        "Recolecta y organiza datos, manejando el término \"frecuencia\" en tablas y datos.",
+        "Describe, interpreta y saca conclusiones en forma oral y escrita sobre la información que proporcionan tablas, diagramas y gráficos sencillos sobre situaciones familiares del entorno."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Calcula la media aritmética, moda y mediana de datos ordenados.",
+      "lapso": "",
+      "indicadores": [
+        "Calcula medidas de tendencia central de datos ordenados.",
+        "Determina la probabilidad de un suceso.",
+        "Calcula la media aritmética de datos ordenados.",
+        "Calcula la moda de datos ordenados.",
+        "Calcula la mediana de datos ordenados."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Determina la probabilidad de un suceso, discriminando los tipos de casos.",
+      "lapso": "",
+      "indicadores": [
+        "Conoce la diferencia entre un suceso cualitativo y cuantitativo.",
+        "Discrimnina casos favorables de casos posibles.",
+        "Calcula la probabilidad del suceso."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Aplica criterios de divisibilidad para identificar  los divisores de un número natural dismiminando entre primos y compuestos.",
+      "lapso": "",
+      "indicadores": [
+        "Aplica los criterios de divisibilidad del 2, 3, 4, 5, 7 y 10."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Calcula los múltiplos de un número y los descompone en sus factores primos aplicando los criterios de divisibilidad.",
+      "lapso": "",
+      "indicadores": [
+        "Determina los múltiplos de dos o tres números.",
+        "Determina los divisores de un número.",
+        "Descompone números compuestos en factores primos, aplicando los criterios de divisibilidad."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Calcula el mcm y el MCD para resolver problemas de  la vida cotidiana.",
+      "lapso": "",
+      "indicadores": [
+        "Calcula el m.c.m. entre dos o más números.",
+        "Comprueba que el m.c.m. de varios números es divisible por cada uno de ellos.",
+        "Calcula el M.C.D. entre dos o más números.",
+        "Resuelve problemas calculando el M.C.D.",
+        "Resuelve problemas donde sea necesario calcular el m.c.m."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce el valor posicional de números naturales y su conversión a otros sistemas numéricos:  romano, binario y quinario.",
+      "lapso": "",
+      "indicadores": [
+        "Diferencia entre sistemas de numeración posicional y no posicional.",
+        "Lee y escribe números con los símbolos romanos.",
+        "Lee y escribe números naturales y decimales identificando el valor posicional de cada una de sus cifras.",
+        "Realiza la conversión de un número del sistema binario al decimal y viceversa.",
+        "Realiza la conversión de un número del sistema quinario al decimal y viceversa",
+        "Comprueba, utilizando el valor posicional, de qué número obtenido en base 2 ó 5 es un número natural dado."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Utiliza el redondeo y la aproximación  para resolver problemas matemáticos de números naturales y decimales.",
+      "lapso": "",
+      "indicadores": [
+        "Utiliza el redondeo y la aproximación  para resolver problemas matemáticos de números naturales y decimales."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Resuelve ejercicios con operaciones combinadas de suma, resta, multiplicación, y división  con signos de agrupación.",
+      "lapso": "",
+      "indicadores": [
+        "Resuelve ejercicios con operaciones combinadas de suma y  resta de números naturales.",
+        "Resuelve ejercicios con operaciones combinadas: suma, resta, multiplicación y  división.",
+        "Utiliza los signos de agrupación para resolver las operaciones combinadas."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Representa, escribe y establece comparaciones entre fracciones (Conjunto Q).",
+      "lapso": "",
+      "indicadores": [
+        "Lee y escribe fracciones identificando su valor.",
+        "Interpreta fracciones a través de su representación gráfica.",
+        "Transforma fracciones a números decimales.",
+        "Transforma fracciones a números mixtos.",
+        "Identifica y construye fracciones equivalentes (amplificación y simplificación).",
+        "Compara y ordena fracciones."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Interpreta y resuelve operaciones combinadas de adición y sustracción de fracciones con igual  y distinto denominador.",
+      "lapso": "",
+      "indicadores": [
+        "Interpreta y resuelve operaciones de adición de fracciones de igual denominador.",
+        "Interpreta y resuelve operaciones de adición de fracciones de diferente denominador.",
+        "Interpreta y resuelve operaciones de sustracción de fracciones de igual denominador.",
+        "Interpreta y resuelve operaciones de sustracción de fracciones de diferente denominador."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Interpreta y resuelve operaciones de multiplicación de fracciones y expresa los resultados en forma de fracción irreducible.",
+      "lapso": "",
+      "indicadores": [
+        "Interpreta y resuelve operaciones de multiplicación de fracciones y expresa los resultados en forma de fracción irreducible."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Interpreta y resuelve operaciones de división de fracciones y expresa los resultados en forma de fracción irreducible.",
+      "lapso": "",
+      "indicadores": [
+        "Interpreta y resuelve operaciones de división de fracciones y expresa los resultados en forma de fracción irreducible."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Resuelve ejercicios combinados de adición, sustracción, multiplicación y división de fracciones y expresa los resultados en forma de fracción irreducible.",
+      "lapso": "",
+      "indicadores": [
+        "Resuelve ejercicios combinados de adición, sustracción, multiplicación y división de fracciones y expresa los resultados en forma de fracción irreducible."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Razona y resuelve problemas combinados de suma, resta, multiplicación, división y fracciones con números naturales y decimales.",
+      "lapso": "",
+      "indicadores": [
+        "Razona y resuelve problemas combinados de suma, resta, multiplicación, división con números naturales y decimales.",
+        "Relaciona el resultado obtenido con las preguntas planteadas en el problema."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Calcula la potencia de números naturales y resuelve operaciones con potencias.",
+      "lapso": "",
+      "indicadores": [
+        "Interpreta y resuelve potencias como multiplicación de factores iguales.",
+        "Calcula el valor de las potencias indicadas, diferenciando la base, el exponente y la potencia.",
+        "Resuelve  adiciones y sustracciones de  potencias.",
+        "Resuelve multiplicación de potencias de igual base.",
+        "Resuelve multiplicación de potencias de bases diferentes.",
+        "Resuelve divisiones de potencias de igual bases.",
+        "Resuelve divisiones de potencias de bases diferentes.",
+        "Calcula potencias de potencias."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Identifica y resuelve raíz cuadrada y cúbica.",
+      "lapso": "",
+      "indicadores": [
+        "Calcula cuadrados perfectos.",
+        "Calcula cubos perfectos.",
+        "Resuelve operaciones con raíces."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Plantea y resuelve ecuaciones de primer grado con una incógnita.",
+      "lapso": "",
+      "indicadores": [
+        "Plantea ecuaciones.",
+        "Resuelve operaciones de ecuaciones.",
+        "Resuelve problemas de ecuaciones."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Plantea y resuelve ecuaciones equivalentes aplicando las propiedades de igualdad.",
+      "lapso": "",
+      "indicadores": [
+        "Plantea ecuaciones equivalentes.",
+        "Resuelve ecuaciones equivalentes aplicando las propiedades de igualdad."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Utiliza la noción de proporcionalidad para resolver operaciones y problemas.",
+      "lapso": "",
+      "indicadores": [
+        "Resuelve ejercicios de proporcionalidad.",
+        "Resuelve operaciones de regla de tres directa.",
+        "Resuelve operaciones de regla de tres inversa.",
+        "Resuelve problemas aplicando la regla de tres o la tabla de proporcionalidad."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Interpreta, escribe, calcula y resuelve problemas de porcentajes.",
+      "lapso": "",
+      "indicadores": [
+        "Realiza conversiones de porcentajes a decimales y fracciones.",
+        "Calcula ejercicios de porcentajes (aplicando los tres casos).",
+        "Resuelve problemas aplicando las nociones de porcentaje."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Interpreta y resuelve problemas de interés",
+      "lapso": "",
+      "indicadores": [
+        "Resuelve problemas de interés aplicando una de las doce fórmulas."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce, relaciona y realiza conversiones de medidas de longitud.",
+      "lapso": "",
+      "indicadores": [
+        "Resuelve problemas de medidas de longitud.",
+        "Establece equivalencias y realiza conversiones de medidas de longitud."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce, relaciona y realiza conversiones de medidas de peso.",
+      "lapso": "",
+      "indicadores": [
+        "Resuelve problemas de medidas de peso.",
+        "Establece equivalencias y realiza conversiones de medidas de peso."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Reconoce, relaciona y realiza conversiones de medidas de capacidad.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce el barril como medida de capacidad de uso corriente en las actividades económicas del país.",
+        "Establece equivalencias y realiza conversiones de medidas de capacidad."
+      ]
+    },
+    {
+      "categoria": "Adquisición competencias nuevas",
+      "competencia": "Analiza y resuelve operaciones y problemas relacionados con el sistema de numeración sexagesimal.",
+      "lapso": "",
+      "indicadores": [
+        "Realiza conversiones de medidas de tiempo.",
+        "Resuelve operaciones del sistema de numeración sexagesimal.",
+        "Analiza y resuelve problemas en el sistema sexagesimal."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Construye e intersecta diversos tipos de rectas aplicando técnicas de la geometría.",
+      "lapso": "",
+      "indicadores": [
+        "Traza segmentos, semirrectas y rectas con sus elementos correspondientes y los diferencia entre sí.",
+        "Traza e identifica rectas paralelas y perpendiculares.",
+        "Traza rectas paralelas y perpendiculares para que cumplan el teorema de Thales.",
+        "Traza rectas paralelas y perpendiculares para que cumplan el teorema de Pitágoras."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Resuelve ejercicios con ángulos según su medida y su posición.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica el tipo de ángulo de acuerdo al tamaño de su abertura.",
+        "Grafica distintos tipos de ángulos con características y medidas específicas.",
+        "Transporta ángulos de un lugar a otro utilizando la regla y el compás.",
+        "Resuelve operaciones de adición y sustracción de ángulos."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Reconoce la relación de los ángulos formados por una recta secante a  rectas dos paralelas.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica los ángulos suplementarios.",
+        "Conoce los ángulos opuestos por el vértice.",
+        "Discrimina los ángulos correspondientes.",
+        "Reconoce los ángulos alternos tanto internos como externos."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Reconoce, clasifica y traza los diferentes tipos de triángulos según la medida de sus lados o de sus ángulos.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce los diferentes tipos de triángulos según la medida de sus lados o de sus ángulos.",
+        "Clasifica los diferentes tipos de triángulos según la medida de sus lados o de sus ángulos.",
+        "Traza los diferentes tipos de triángulos según a medida de sus lados o de sus ángulos."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Reconoce y traza las bisectrices, mediatrices y alturas de un triángulo y lo inscribe o circunscribe a una circunferencia.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce y traza las mediatrices de un triángulo.",
+        "Reconoce y traza las alturas de un triángulo.",
+        "Reconoce y traza  las medianas de un triángulo.",
+        "Reconoce y traza las bisectrices de un triángulo.",
+        "Traza la circunferencia inscrita y la circunferencia circunscrita a un triángulo."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Construye triángulos a partir de lados y ángulos dados.",
+      "lapso": "",
+      "indicadores": [
+        "Construye triángulos a partir de un lado y dos ángulos adyacentes.",
+        "Construye triángulos a partir de tres lados.",
+        "Construye triángulos a partir de dos lados y el ángulo comprendido."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Reconoce las propiedades de los triángulos, relacionando sus ángulos.",
+      "lapso": "",
+      "indicadores": [
+        "La suma de los ángulos internos de un triángulo da 180°",
+        "En todo triángulo todo lado será menor que la suma de los otros dos lados.",
+        "La suma de los ángulos externos da 360°",
+        "En un triánguloo a mayor lado se le opone mayor ángulo"
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Define e identifica los polígonos y sus elementos, los clasifica y los inscribe en una circunferencia.",
+      "lapso": "",
+      "indicadores": [
+        "Reconoce las características y los elementos del círculo y la circunferencia.",
+        "Define qué es un polígono.",
+        "Identifica los elementos de los polígonos: lados, ángulos internos, vértices, diagonales.",
+        "Clasifica los polígonos de acuerdo al número de lados.",
+        "Clasifica los polígonos en regulares e irregulares.",
+        "Clasifica los polígonos cóncavos y convexos.",
+        "Inscribe polígonos regulares en una circunferencia."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Traza y clasifica cuadriláteros según el paralelismo de sus lados",
+      "lapso": "",
+      "indicadores": [
+        "Traza  cuadriláteros con medidas y características específicas.",
+        "Clasifica cuadriláteros según el paralelismo de sus lados."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Calcula el perímetro de figuras planas.",
+      "lapso": "",
+      "indicadores": [
+        "Calcula el perímetro de circunferencias.",
+        "Calcula el perímetro de triángulos.",
+        "Calcula el perímetro de cuadriláteros."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Realiza conversiones de unidades de superficie y calcula el área de figuras planas.",
+      "lapso": "",
+      "indicadores": [
+        "Determina los múltiplos y submúltiplos del metro cuadrado.",
+        "Determina el símbolo y equivalencia de unidades de superficie en m² y hace conversiones.",
+        "Calcula el área de figuras planas."
+      ]
+    },
+    {
+      "categoria": "Geometría",
+      "competencia": "Determina volúmenes de cuerpos geométricos y resuelve problemas relacionados con el tema.",
+      "lapso": "",
+      "indicadores": [
+        "Identifica unidades de volumen.",
+        "Determina el símbolo y la equivalencia de unidades de volúmenes en m³.",
+        "Calcula el volumen de distintos cuerpos geométricos.",
+        "Resuelve problemas aplicando nociones de volumen."
+      ]
+    }
+  ]
+}
