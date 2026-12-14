@@ -97,8 +97,59 @@ class ManglarExamBuilder:
       </w:drawing>
     </w:r>"""
 
+    # ------------------------------------------------------------------
+    # Limpieza defensiva de LaTeX: jamás debe aparecer código LaTeX crudo
+    # en la hoja del alumno aunque el modelo lo cuele por error.
+    # ------------------------------------------------------------------
+    _LATEX_SYMBOLS = {
+        "times": "×", "div": "÷", "cdot": "·", "circ": "°", "pi": "π",
+        "leq": "≤", "le": "≤", "geq": "≥", "ge": "≥", "neq": "≠", "ne": "≠",
+        "approx": "≈", "pm": "±", "left": "", "right": "", "quad": " ", "qquad": "  ",
+    }
+
     @staticmethod
-    def _run(text: str, bold: bool = False, italic: bool = False, sz: int = 21, no_proof: bool = True) -> str:
+    def _sanitize_latex(text) -> str:
+        s = str(text)
+
+        # 1) $...$ -> contenido (solo si parece matemática; así no se rompen montos como "$12 000 ... $10 000")
+        def _unwrap(m):
+            inner = m.group(1)
+            return inner if re.search(r"[\\^_{}]", inner) else m.group(0)
+
+        s = re.sub(r"\$([^$\n]{1,120})\$", _unwrap, s)
+        s = re.sub(r"\\\(|\\\)|\\\[|\\\]", "", s)
+
+        # 2) \frac{a}{b} -> a/b (iterativo para fracciones anidadas)
+        def _frac(m):
+            num, den = m.group(1).strip(), m.group(2).strip()
+            if re.search(r"[+\-−×÷\s]", num):
+                num = f"({num})"
+            if re.search(r"[+\-−×÷\s]", den):
+                den = f"({den})"
+            return f"{num}/{den}"
+
+        frac_re = re.compile(r"\\[dt]?frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}")
+        for _ in range(6):
+            new_s = frac_re.sub(_frac, s)
+            if new_s == s:
+                break
+            s = new_s
+
+        # 3) \text{..} y \sqrt{..}
+        s = re.sub(r"\\(?:text|mathrm|mathbf|textbf)\{([^{}]*)\}", r"\1", s)
+        s = re.sub(r"\\sqrt\{([^{}]*)\}", r"√(\1)", s)
+
+        # 4) Símbolos: \times -> ×, \div -> ÷, \circ -> °, etc.
+        def _sym(m):
+            return ManglarExamBuilder._LATEX_SYMBOLS.get(m.group(1), m.group(0))
+
+        s = re.sub(r"\\([A-Za-z]+)(?![A-Za-z])", _sym, s)
+        s = s.replace("\\%", "%").replace("\\,", " ").replace("\\;", " ").replace("\\!", "").replace("\\ ", " ")
+        return s
+
+    @staticmethod
+    def _run(text: str, bold: bool = False, italic: bool = False, sz: int = 21, no_proof: bool = True,
+             sup: bool = False, sub: bool = False) -> str:
         rpr = ['<w:rFonts w:ascii="Arial" w:hAnsi="Arial" w:cs="Arial"/>']
         if bold:
             rpr.append("<w:b/><w:bCs/>")
@@ -107,20 +158,45 @@ class ManglarExamBuilder:
         if no_proof:
             rpr.append("<w:noProof/>")
         rpr.append(f'<w:sz w:val="{sz}"/><w:szCs w:val="{sz}"/>')
-        escaped = escape(str(text))
-        space_attr = ' xml:space="preserve"' if (str(text).startswith(" ") or str(text).endswith(" ") or "  " in str(text)) else ""
+        if sup:
+            rpr.append('<w:vertAlign w:val="superscript"/>')
+        elif sub:
+            rpr.append('<w:vertAlign w:val="subscript"/>')
+        clean = ManglarExamBuilder._sanitize_latex(text)
+        escaped = escape(clean)
+        space_attr = ' xml:space="preserve"' if (clean.startswith(" ") or clean.endswith(" ") or "  " in clean) else ""
         return f'<w:r><w:rPr>{"".join(rpr)}</w:rPr><w:t{space_attr}>{escaped}</w:t></w:r>'
 
-    def _parse_runs(self, text: str, sz: int = 21) -> list:
-        tokens = re.split(r"(\*\*.*?\*\*)", str(text))
+    # Negrita **x**, cursiva *x*, superíndice ^2 / ^{...}, subíndice _{...}
+    _TOKEN_RE = re.compile(
+        r"(\*\*.+?\*\*"
+        r"|\*(?![\s*])[^*\n]+?(?<!\s)\*"
+        r"|\^\{[^{}]*\}"
+        r"|\^[+\-−]?(?:\d+|[A-Za-z])"
+        r"|_\{[^{}]*\})"
+    )
+
+    def _emit_runs(self, text: str, sz: int, bold: bool = False, italic: bool = False) -> list:
         runs = []
-        for tok in tokens:
+        for tok in self._TOKEN_RE.split(text):
             if not tok:
                 continue
-            if tok.startswith("**") and tok.endswith("**"):
-                runs.append(self._run(tok[2:-2], bold=True, sz=sz))
+            if tok.startswith("**") and tok.endswith("**") and len(tok) > 4:
+                runs.extend(self._emit_runs(tok[2:-2], sz, bold=True, italic=italic))
+            elif tok.startswith("*") and tok.endswith("*") and len(tok) > 2 and not tok.startswith("**"):
+                runs.extend(self._emit_runs(tok[1:-1], sz, bold=bold, italic=True))
+            elif tok.startswith("^"):
+                inner = tok[2:-1] if tok.startswith("^{") else tok[1:]
+                runs.append(self._run(inner, bold=bold, italic=italic, sz=sz, sup=True))
+            elif tok.startswith("_{") and tok.endswith("}"):
+                runs.append(self._run(tok[2:-1], bold=bold, italic=italic, sz=sz, sub=True))
             else:
-                runs.append(self._run(tok, bold=False, sz=sz))
+                runs.append(self._run(tok, bold=bold, italic=italic, sz=sz))
+        return runs
+
+    def _parse_runs(self, text: str, sz: int = 21) -> list:
+        clean = self._sanitize_latex(str(text))
+        runs = self._emit_runs(clean, sz)
         return runs if runs else [self._run("", sz=sz)]
 
     @staticmethod
@@ -358,27 +434,242 @@ class ManglarExamBuilder:
             self._p([self._inline_drawing(r_id, GRID_WIDTH_EMU, cy, "Grid")], align="center", before=15, after=75, line=240)
         )
 
-    def add_figure(self, image_path: str, width_cm: float = 15.0, height_cm: float = None):
+    def add_figure(
+        self,
+        image_path: str,
+        width_cm: float = 11.5,
+        height_cm: float = None,
+        max_height_cm: float = 9.0,
+        not_to_scale: bool = False,
+        caption: str = None,
+        exact_scale: bool = False,
+        **kwargs,
+    ):
         self._ensure_header()
-        abs_path = os.path.abspath(image_path)
+        if not image_path:
+            return
+        abs_path = os.path.abspath(str(image_path))
         if not os.path.exists(abs_path):
             return
-        if height_cm is None:
-            try:
-                from PIL import Image
-                with Image.open(abs_path) as im:
-                    w_px, h_px = im.size
-                    height_cm = width_cm * (h_px / float(w_px))
-            except Exception:
-                height_cm = width_cm * 0.32
+
+        w_px, h_px = None, None
+        try:
+            from PIL import Image
+
+            with Image.open(abs_path) as im:
+                w_px, h_px = im.size
+        except Exception:
+            w_px, h_px = None, None
+
+        if exact_scale and w_px and h_px:
+            # Escala física real 1:1 a 300 DPI (1 cm matemático = 1 cm impreso en papel Carta)
+            w_cm = (float(w_px) / 300.0) * 2.54
+            h_cm = (float(h_px) / 300.0) * 2.54
+        else:
+            w_cm = float(width_cm) if width_cm else 11.5
+            if w_cm > 17.0:
+                scale_w = 17.0 / w_cm
+                w_cm = 17.0
+                if height_cm is not None:
+                    height_cm = float(height_cm) * scale_w
+            if height_cm is None:
+                if w_px and h_px:
+                    h_cm = w_cm * (float(h_px) / float(w_px))
+                else:
+                    h_cm = w_cm * 0.32
+            else:
+                h_cm = float(height_cm)
+
+            if max_height_cm and h_cm > float(max_height_cm):
+                scale_h = float(max_height_cm) / h_cm
+                w_cm *= scale_h
+                h_cm = float(max_height_cm)
+
         r_id = self._register_media(abs_path)
-        cx = int(width_cm * 360000)
-        cy = int(height_cm * 360000)
+        cx = int(round(w_cm * 360000))
+        cy = int(round(h_cm * 360000))
+        has_footer = bool(not_to_scale or caption)
+
         self.body_parts.append(
-            self._p([self._inline_drawing(r_id, cx, cy, "Figura")], align="center", before=10, after=40, keep_next=True)
+            self._p(
+                [self._inline_drawing(r_id, cx, cy, "Figura")],
+                align="center",
+                before=10,
+                after=10 if has_footer else 40,
+                keep_next=True,
+            )
         )
 
+        if not_to_scale:
+            self.body_parts.append(
+                self._p(
+                    [self._run("Diagrama no dibujado a escala.", italic=True, sz=17)],
+                    align="center",
+                    before=0,
+                    after=10 if caption else 35,
+                    line=210,
+                    keep_next=False,
+                )
+            )
+
+        if caption:
+            self.body_parts.append(
+                self._p(
+                    self._parse_runs(str(caption), sz=18),
+                    align="center",
+                    before=0,
+                    after=35,
+                    line=220,
+                    keep_next=False,
+                )
+            )
+
     add_image = add_figure
+
+    def add_figures_row(
+        self,
+        images: list,
+        max_height_cm: float = 6.5,
+        not_to_scale: bool = False,
+        **kwargs,
+    ):
+        """
+        Inserta 2 o 3 figuras lado a lado en una tabla OpenXML sin bordes (`10200 dxa`
+        repartidos equitativamente), aceptando rutas `"fig.png"` o tuplas `("fig.png", "Pie")`.
+        """
+        self._ensure_header()
+        if not images:
+            return
+
+        valid_items = []
+        for item in images:
+            img_p, cap = None, None
+            if isinstance(item, dict):
+                img_p = item.get("path") or item.get("image")
+                cap = item.get("caption")
+            elif isinstance(item, (list, tuple)):
+                if len(item) >= 1:
+                    img_p = item[0]
+                if len(item) >= 2 and item[1]:
+                    cap = str(item[1])
+            else:
+                img_p = item
+
+            if img_p:
+                abs_p = os.path.abspath(str(img_p))
+                if os.path.exists(abs_p):
+                    valid_items.append((abs_p, cap))
+
+        if not valid_items:
+            return
+
+        n = len(valid_items)
+        total_dxa = 10200
+        base_col = total_dxa // n
+        col_widths = [base_col] * n
+        col_widths[-1] = total_dxa - sum(col_widths[:-1])
+        grid_cols = "".join(f'<w:gridCol w:w="{w}"/>' for w in col_widths)
+        any_caption = any(cap for _, cap in valid_items)
+
+        img_cells = []
+        cap_cells = []
+        for col_w, (abs_p, cap) in zip(col_widths, valid_items):
+            max_cell_w_cm = max(2.0, (col_w / 600.0) - 0.5)
+            w_px, h_px = None, None
+            try:
+                from PIL import Image
+
+                with Image.open(abs_p) as im:
+                    w_px, h_px = im.size
+            except Exception:
+                w_px, h_px = None, None
+
+            if w_px and h_px:
+                nat_w_cm = (float(w_px) / 300.0) * 2.54
+                w_cm = min(max_cell_w_cm, max(3.0, nat_w_cm))
+                h_cm = w_cm * (float(h_px) / float(w_px))
+            else:
+                w_cm = max_cell_w_cm
+                h_cm = w_cm * 0.6
+
+            if max_height_cm and h_cm > float(max_height_cm):
+                scale_h = float(max_height_cm) / h_cm
+                w_cm *= scale_h
+                h_cm = float(max_height_cm)
+
+            r_id = self._register_media(abs_p)
+            cx = int(round(w_cm * 360000))
+            cy = int(round(h_cm * 360000))
+
+            img_p_xml = self._p(
+                [self._inline_drawing(r_id, cx, cy, "FiguraFila")],
+                align="center",
+                before=6,
+                after=6,
+                keep_next=bool(any_caption or not_to_scale),
+            )
+            img_cells.append(
+                f"""<w:tc>
+              <w:tcPr><w:tcW w:w="{col_w}" w:type="dxa"/><w:vAlign w:val="center"/></w:tcPr>
+              {img_p_xml}
+            </w:tc>"""
+            )
+
+            if any_caption:
+                cap_p_xml = self._p(
+                    self._parse_runs(cap or "", sz=18),
+                    align="center",
+                    before=2,
+                    after=8,
+                    line=215,
+                    keep_next=bool(not_to_scale),
+                )
+                cap_cells.append(
+                    f"""<w:tc>
+                  <w:tcPr><w:tcW w:w="{col_w}" w:type="dxa"/><w:vAlign w:val="top"/></w:tcPr>
+                  {cap_p_xml}
+                </w:tc>"""
+                )
+
+        rows_xml = [f"<w:tr><w:trPr><w:cantSplit/></w:trPr>{''.join(img_cells)}</w:tr>"]
+        if any_caption:
+            rows_xml.append(f"<w:tr><w:trPr><w:cantSplit/></w:trPr>{''.join(cap_cells)}</w:tr>")
+
+        tbl_xml = f"""<w:tbl>
+      <w:tblPr>
+        <w:tblW w:w="{total_dxa}" w:type="dxa"/>
+        <w:jc w:val="center"/>
+        <w:tblBorders>
+          <w:top w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+          <w:left w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+          <w:bottom w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+          <w:right w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+          <w:insideH w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+          <w:insideV w:val="none" w:sz="0" w:space="0" w:color="auto"/>
+        </w:tblBorders>
+        <w:tblCellMar>
+          <w:top w:w="30" w:type="dxa"/><w:left w:w="60" w:type="dxa"/>
+          <w:bottom w:w="30" w:type="dxa"/><w:right w:w="60" w:type="dxa"/>
+        </w:tblCellMar>
+      </w:tblPr>
+      <w:tblGrid>{grid_cols}</w:tblGrid>
+      {''.join(rows_xml)}
+    </w:tbl>"""
+        self.body_parts.append(tbl_xml)
+
+        if not_to_scale:
+            self.body_parts.append(
+                self._p(
+                    [self._run("Diagrama no dibujado a escala.", italic=True, sz=17)],
+                    align="center",
+                    before=4,
+                    after=35,
+                    line=210,
+                    keep_next=False,
+                )
+            )
+        else:
+            self.body_parts.append(self._p([], before=0, after=30, line=80))
 
     def add_table(self, headers: list, rows: list, col_widths: list = None, font_sz: int = 19, alignments: list = None, keep_with_next: bool = False, **kwargs):
         self._ensure_header()

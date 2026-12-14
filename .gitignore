@@ -18,3 +18,7 @@ env/
 # Archivos temporales de Office
 ~$*.docx
 ~$*.xlsx
+
+# Base de datos local de respaldo del historial
+.local_data/
+*.sqlite3

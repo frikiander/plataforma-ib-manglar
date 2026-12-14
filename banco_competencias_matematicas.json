@@ -1,19 +1,9 @@
 {
-  "null": [
-    {
-      "categoria": "General",
-      "competencia": "Competencia",
-      "lapso": "",
-      "indicadores": [
-        "Indicadores"
-      ]
-    }
-  ],
   "1er Grado": [
     {
       "categoria": "RUTINAS",
       "competencia": "Utiliza técnicas de cálculo mental para expresar el resultado de adiciones y sustracciones, realizando una operación sencilla o combinada.",
-      "lapso": "I lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Reconoce mentalmente cada unidad.",
         "Suma y resta de  derecha, a izquierda.",
@@ -24,7 +14,7 @@
     {
       "categoria": "RUTINAS",
       "competencia": "Ordena y resuelve adiciones simples y complejas de dos o tres sumandos con cifras hasta la centena.",
-      "lapso": "I lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Ordena y resuelve adiciones simples, de dos o tres sumandos, con cifras hasta la decena.",
         "Agrupa números que sumen una cantidad indicada.",
@@ -36,7 +26,7 @@
     {
       "categoria": "RUTINAS",
       "competencia": "Ordena y resuelve sustracciones simples con cantidades de 3 cifras.",
-      "lapso": "I lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Resuelve sustracciones simples hasta la decena.",
         "Resuelve sustracciones simples con cantidades hasta la centena.",
@@ -46,7 +36,7 @@
     {
       "categoria": "RUTINAS",
       "competencia": "Resuelve problemas simples de lógica, utilizando procedimientos de adición y sustracción.",
-      "lapso": "I lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Resuelve problemas sencillos de adición.",
         "Resuelve problemas simples de sustracción.",
@@ -65,7 +55,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Clasifica  objetos de manera concreta y simbólica, tomando en cuenta tres criterios: tamaño, forma y color.",
-      "lapso": "I lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Clasifica  objetos de manera simbólica, tomando en cuenta tres criterios: tamaño, forma, color, etc."
       ]
@@ -73,7 +63,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Agrupa en conjuntos colecciones de elementos, los clasifica de acuerdo a la cantidad que contienen y establece comparaciones entre ellos.",
-      "lapso": "I lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Identifica y forma el concepto de par, trío, cuarteto, quinteto y docena, a partir de unidades.",
         "Establece relaciones \"más que\", \"menos que\", \"tantos como\",... comparando colecciones de elementos."
@@ -82,7 +72,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Construye y completa series gráficas discriminando figuras y colores.",
-      "lapso": "I lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Construye y completa series gráficas discriminando color."
       ]
@@ -90,7 +80,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Lee y escribe números naturales hasta la unidad de mil en números y letras.",
-      "lapso": "I lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Lee y escribe números naturales desde el 1 hasta el 99 en números.",
         "Lee y escribe números naturales desde el 1 hasta el 99 en letras.",
@@ -101,7 +91,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Reconoce y escribe el número anterior y posterior a otro número.",
-      "lapso": "I lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Reconoce y escribe el número anterior y posterior a otro número."
       ]
@@ -109,7 +99,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Reconoce el valor posicional de los números hasta la decena.",
-      "lapso": "I lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Reconoce el valor posicional de los números (unidad y decena).",
         "Compone y descompone números naturales en unidades y decenas.",
@@ -119,7 +109,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Reconoce el valor posicional de los números hasta la centena.",
-      "lapso": "I lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Reconoce el valor posicional de losnúmeros (unidad, decena y centena).",
         "Compone y descompone números naturales en unidades, decenas y centenas.",
@@ -166,7 +156,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Compara cantidades de números naturales utilizando los signos: \"=\", \">\" y \"<\".",
-      "lapso": "I lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Compara cantidades de números naturales utilizando los signos: \"=\", \">\" y \"<\"."
       ]
@@ -1710,7 +1700,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Reconoce el valor que representa un dígito de acuerdo a la posición que ocupe en un número.",
-      "lapso": "1er lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Ubica los números naturales en el cartel de valores.",
         "Ubica los números decimales en el cartel de valores.",
@@ -1722,7 +1712,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Identifica la parte entera y la parte decimal de un número que comprenda desde la centena de millón hasta la diezmilésima.",
-      "lapso": "1er lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Identifica la parte entera  de un número hasta la centena de millón.",
         "Identifica la parte  decimal de un número hasta la diezmilésima."
@@ -1731,7 +1721,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Identifica la parte entera y la parte decimal de un número que comprenda desde la centena de millardo hasta la diezmilésima.",
-      "lapso": "1er lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Identifica la parte entera  de un número hasta la centena de millardo.",
         "Identifica la parte  decimal de un número hasta la diezmilésima."
@@ -1740,7 +1730,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Ubica en la recta numérica números enteros  y decimales.",
-      "lapso": "1er lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Ubica en la recta numérica números enteros",
         "Ubica en la recta numérica números decimales."
@@ -1749,7 +1739,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Compone y descompone números  naturales y decimales según el valor posicional de sus cifras.",
-      "lapso": "1er lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Compone números naturales según el valor posicional de sus cifras.",
         "Compone números decimales  según el valor posicional de sus cifras.",
@@ -1760,7 +1750,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Ordena los números naturales  y decimales  utilizando correctamente los signos \"mayor que\", \"menor que\" e \"igual que\".",
-      "lapso": "1er lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Ordena de menor a mayor los números naturales y decimales.",
         "Ordena de mayor a menor los números naturales y decimales.",
@@ -1770,7 +1760,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Reconoce y escribe los números pares e impares.",
-      "lapso": "1er lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Reconoce y escribe números impares.",
         "Reconoce y escribe números pares."
@@ -1779,7 +1769,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Discrimina números primos y compuestos.",
-      "lapso": "1er lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Reconoce los números primos y sus características.",
         "Identifica números compuestos."
@@ -1788,7 +1778,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Identifica y escribe los símbolos y valores del sistema de numeración romano.",
-      "lapso": "1er lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Identifica los símbolos básicos del sistema de numeración romano.",
         "Transforma números naturales en números romanos.",
@@ -1800,7 +1790,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Conoce el concepto de adición e identifica sus elementos y signo.",
-      "lapso": "1er lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Define qué es la adición.",
         "Reconoce los elementos y signo de la adición: sumandos, suma y más."
@@ -1809,7 +1799,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Identifica y aplica las propiedades de la adición de números naturales y decimales: conmutativa, asociativa y elemento neutro.",
-      "lapso": "1er lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Identifica y aplica la propiedad conmutativa a la adición de números naturales y decimales.",
         "Identifica y aplica la propiedad asociativa a la adición de números naturales y decimales.",
@@ -1819,7 +1809,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Conoce el concepto de sustracción  e identifica sus elementos y signo.",
-      "lapso": "1er lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Define qué es la sustracción.",
         "Reconoce los elementos y signo de la sustracción: minuendo, sustraendo, diferencia o resta, menos."
@@ -1828,7 +1818,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Conoce el concepto de multiplicación e identifica sus elementos y signo.",
-      "lapso": "1er lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Define qué es la multiplicación.",
         "Identifica sus elementos y signo: factores, producto y por."
@@ -1837,7 +1827,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Identifica y aplica las propiedades conmutativa, asociativa, distributiva y elemento neutro de la multiplicación de números naturales y decimales para facilitar los cálculos.",
-      "lapso": "1er lapso",
+      "lapso": "I Lapso",
       "indicadores": [
         "Identifica y aplica la propiedad conmutativa de la multiplicación.",
         "Identifica y aplica la propiedad asociativa de la multiplicación.",
@@ -1848,7 +1838,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Conoce el concepto de división, identifica los tipos, sus elementos y signo.",
-      "lapso": "2do lapso",
+      "lapso": "II Lapso",
       "indicadores": [
         "Define qué es una división.",
         "Define los tipos de división: exacta e inexacta.",
@@ -1858,7 +1848,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Calcula el cociente y el resto de divisiones exactas e inexactas en las que el dividendo es un número natural y/o decimal de siete cifras y el divisor es un número natural y/o decimal de dos cifras.",
-      "lapso": "2do lapso",
+      "lapso": "II Lapso",
       "indicadores": [
         "Calcula el cociente y el resto de divisiones exactas e inexactas en las que el dividendo es un número natural de siete cifras y el divisor es un número natural de dos cifras.",
         "Calcula el cociente y el resto de divisiones exactas e inexactas en las que el dividendo es un número natural o decimal de siete cifras y el divisor es un número natural de dos cifras.",
@@ -1869,7 +1859,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Determina los múltiplos de cualquier número natural.",
-      "lapso": "2do lapso",
+      "lapso": "II Lapso",
       "indicadores": [
         "Determina los múltiplos de cualquier número natural.",
         "Utiliza la expresión \"es múltiplo de\" al relacionar dos números naturales."
@@ -1878,7 +1868,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Determina los divisores de cualquier número natural aplicando criterios de divisibilidad para identificar  los divisores de un número natural discriminando entre primos y compuestos.",
-      "lapso": "2do lapso",
+      "lapso": "II Lapso",
       "indicadores": [
         "Determina los divisores de cualquier número natural.",
         "Utiliza la expresión \"es divisor de\" al relacionar dos números naturales.",
@@ -1890,7 +1880,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Representa conjuntos de elementos y establece relaciones de pertenencia.",
-      "lapso": "3er lapso",
+      "lapso": "III Lapso",
       "indicadores": [
         "Representa conjuntos utilizando diagramas, llaves  y símbolos.",
         "Establece relaciones de pertenencia con sus elementos."
@@ -1899,7 +1889,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Organiza  y representa datos, manejando el término frecuencia en tablas y gràficos de puntos, barras y pictogramas",
-      "lapso": "3er lapso",
+      "lapso": "III Lapso",
       "indicadores": [
         "Recolecta y organiza datos en tablas de  frecuencia.",
         "Representa en gráficos de barra y pictogramas  la información estadística."
@@ -1908,7 +1898,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Interpreta y saca conclusiones en forma oral y escrita sobre la información que proporcionan tablas, diagramas y gráficos estadísticos.",
-      "lapso": "3er lapso",
+      "lapso": "III Lapso",
       "indicadores": [
         "Respondiendo preguntas como ¿cuál es el dato más frecuente, menos frecuente o tan frecuente como? a partir de la información de tablas y gráficos."
       ]
@@ -1916,7 +1906,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Establece la probabilidad de un evento a partir de comparaciones de casos de la vida cotidiana. utilizando el vocabulario apropiado.",
-      "lapso": "3er lapso",
+      "lapso": "III Lapso",
       "indicadores": [
         "Establece comparaciones utilizando el vocabulario más probable, menos probable e igual de probable.",
         "Identifica lan probabilidad de un suceso según las afirmaciones: seguro, probable, improbable e imposible."
@@ -1925,7 +1915,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Define y reconoce la fracción y sus elementos identificando fracciones propias e impropias en planteamientos concretos.",
-      "lapso": "2do lapso",
+      "lapso": "II Lapso",
       "indicadores": [
         "Reconoce y define el numerador como elemento de la fracción.",
         "Define y reconoce el denominador como elemento de la fracción.",
@@ -1938,7 +1928,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Identifica y determina fracciones equivalentes en un conjunto de fracciones dadas.",
-      "lapso": "2do lapso",
+      "lapso": "II Lapso",
       "indicadores": [
         "Identifica fracciones equivalentes en un conjunto de fracciones dadas.",
         "Determina fracciones equivalentes en un conjunto de fracciones dadas.",
@@ -1949,7 +1939,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Suma y resta  de fracciones con igual y diferente  denominador .",
-      "lapso": "2do lapso",
+      "lapso": "II Lapso",
       "indicadores": [
         "Suma  fracciones con igual denominador.",
         "Suma  fracciones con diferente denominador.",
@@ -1960,7 +1950,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Interpreta y resuelve operaciones de multiplicación de fracciones.",
-      "lapso": "2do lapso",
+      "lapso": "II Lapso",
       "indicadores": [
         "Interpreta y resuelve operaciones de multiplicación de fracciones."
       ]
@@ -1968,7 +1958,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Razona y resuelve problemas utilizando fracciones, propias e impropias.",
-      "lapso": "2do lapso",
+      "lapso": "II Lapso",
       "indicadores": [
         "Resuelve problemas de operaciones combinadas con fracciones propias.",
         "Resuelve problemas de operaciones combinadas con fracciones impropias y números mixtos."
@@ -1977,7 +1967,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Realiza conversiones y equivalencias de las unidades de medidas de longitud.",
-      "lapso": "3er lapso",
+      "lapso": "III Lapso",
       "indicadores": [
         "Busca equivalencias de los múltiplos y submúltiplos con respecto al metro.",
         "Realiza conversiones de la medida de longitud."
@@ -1986,7 +1976,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Realiza conversiones y equivalencias de las unidades de medidas de masa.",
-      "lapso": "3er lapso",
+      "lapso": "III Lapso",
       "indicadores": [
         "Busca equivalencias de los múltiplos y submúltiplos con respecto al gramo.",
         "Realiza conversiones de la medida de masa."
@@ -1995,7 +1985,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Realiza conversiones y equivalencias de las unidades de medidas de capacidad.",
-      "lapso": "3er lapso",
+      "lapso": "III Lapso",
       "indicadores": [
         "Busca equivalencias de los múltiplos y submúltiplos con respecto al litro.",
         "Realiza conversiones de la medida de capacidad."
@@ -2004,7 +1994,7 @@
     {
       "categoria": "Adquisición competencias nuevas",
       "competencia": "Identifica y relaciona las medidas de tiempo: segundo, minuto, hora, día, semana, mes, año, quinquenio, década, siglo, etc.",
-      "lapso": "3er lapso",
+      "lapso": "III Lapso",
       "indicadores": [
         "Identifica y relaciona las medidas de tiempo: segundo, minuto, hora, día, semana, mes, año, quinquenio, década, siglo, etc."
       ]
@@ -2012,7 +2002,7 @@
     {
       "categoria": "Geometría",
       "competencia": "Identifica y utiliza las escuadras para el trazado de rectas paralelas y perpendiculares.",
-      "lapso": "I LAPSO",
+      "lapso": "I Lapso",
       "indicadores": [
         "Identifica los tipos de escuadra.",
         "Traza rectas paralelas y perpendiculares utilizando las dos escuadras.",
@@ -2094,7 +2084,7 @@
     {
       "categoria": "Geometría",
       "competencia": "Identifica y construye paralelogramos, a partir de la medida de sus lados o ángulos, utilizando correctamente los instrumentos geométricos.",
-      "lapso": "2do",
+      "lapso": "II Lapso",
       "indicadores": [
         "Identifica los diferentes tipos de paralelogramos.",
         "Construye paralelogramos atendiendo a condiciones dadas. (cuadrados, rectángulos, rombos y romboides)"
@@ -2132,7 +2122,7 @@
     {
       "categoria": "Geometría",
       "competencia": "Traza circunferencias atendiendo a las medidas de radio y diámetro.",
-      "lapso": "3er lapso",
+      "lapso": "III Lapso",
       "indicadores": [
         "Diferencia el círculo de la circunferencia.",
         "Traza circunferencias atendiendo a las medidas de radio y diámetro.",

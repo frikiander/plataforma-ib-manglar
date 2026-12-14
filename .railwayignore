@@ -6,3 +6,5 @@ __pycache__/
 *.pyc
 build_ib*.py
 iniciar_plataforma.bat
+.local_data/
+*.sqlite3
