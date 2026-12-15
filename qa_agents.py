@@ -1096,7 +1096,8 @@ def _build_planner_model_chain(planner_model: str | None, fallback_models: list[
 def propose_wizard_blueprint(
     *,
     api_key: str,
-    extracted_docs_text: str,
+    extracted_docs_text: str = "",
+    competencias_block: str = "",
     grado: str,
     lapso: str,
     nivel: str,
@@ -1104,14 +1105,15 @@ def propose_wizard_blueprint(
     ib_focus_mode: str = "BOTH",
     default_ib_level: str = "SL",
     max_student_pages: int = 4,
+    geometry_only: bool = False,
     planner_model: str | None = None,
     fallback_models: list[str] | None = None,
     http_post: Callable[..., Any] | None = None,
 ) -> WizardExamBlueprint:
     """
-    Analiza los 1 a 3 documentos subidos por el docente y propone un `WizardExamBlueprint`
-    pre-llenado ejercicio por ejercicio (tema, enunciado, incisos, AA/AI, SL/HL y gráfico
-    editorial recomendado) con respaldo automático multi-modelo y reporte de errores.
+    Analiza los documentos fuente y/o las competencias e indicadores seleccionados por el docente
+    y propone un `WizardExamBlueprint` pre-llenado ejercicio por ejercicio (tema, enunciado, incisos,
+    AA/AI, SL/HL y gráfico editorial recomendado) con respaldo automático multi-modelo.
     """
     fallback = build_default_wizard_blueprint(
         num_exercises=num_exercises,
@@ -1122,29 +1124,50 @@ def propose_wizard_blueprint(
     if not api_key:
         fallback.planner_error = "No se encontró clave API de OpenRouter."
         return fallback
-    if not extracted_docs_text.strip():
-        fallback.planner_error = "No se pudo extraer texto de los documentos cargados."
+    if not extracted_docs_text.strip() and not competencias_block.strip():
+        fallback.planner_error = "Debes cargar al menos un documento o indicar competencias e indicadores."
         return fallback
 
     post_fn = http_post or requests.post
-    valid_graphics = list(WIZARD_GRAPHIC_MODES.keys())
+    valid_graphics = (
+        ["draw_polygon_dimensioned", "draw_angle_or_lines", "svg", "auto", "none"]
+        if geometry_only
+        else list(WIZARD_GRAPHIC_MODES.keys())
+    )
     model_chain = _build_planner_model_chain(planner_model, fallback_models)
 
-    prompt = f"""Analiza el contenido extraído de los documentos fuente del docente ({grado}, {lapso}, nivel {nivel}) y diseña una PROPUESTA INICIAL COMPLETA de exactamente {num_exercises} ejercicios estilo IB listos para revisión y personalización del docente.
+    geometry_rule = (
+        "\n- REGLA ESTRICTA DE SOLO GEOMETRÍA: EL 100 % de los ejercicios propuestos DEBEN pertenecer exclusivamente al eje de GEOMETRÍA "
+        "(rectas, semirrectas, segmentos, paralelas/perpendiculares con escuadras, ángulos, polígonos, perímetro, área, circunferencia, simetría o plano geométrico acorde al grado). "
+        "PROHIBIDO incluir ejercicios de aritmética pura sin contexto geométrico. Prioriza gráficos técnicos (`draw_polygon_dimensioned`, `draw_angle_or_lines` o `svg`)."
+        if geometry_only
+        else ""
+    )
+
+    if extracted_docs_text.strip():
+        source_section = (
+            f"CONTENIDO EXTRAÍDO DE LAS PRUEBAS SUBIDAS:\n{extracted_docs_text[:14000]}\n\n"
+            + (f"COMPETENCIAS E INDICADORES DE REFERENCIA:\n{competencias_block[:5000]}" if competencias_block.strip() else "")
+        )
+        origin_instruction = "Analiza el contenido extraído de los documentos fuente del docente"
+    else:
+        source_section = f"COMPETENCIAS, INDICADORES Y DIRECTRICES SELECCIONADAS POR EL DOCENTE (DISEÑO DESDE CERO SIN ARCHIVO PREVIO):\n{competencias_block[:12000]}"
+        origin_instruction = "Diseña desde cero a partir de las competencias e indicadores indicados por el docente"
+
+    prompt = f"""{origin_instruction} ({grado}, {lapso}, nivel {nivel}) una PROPUESTA INICIAL COMPLETA de exactamente {num_exercises} ejercicios estilo IB listos para revisión y personalización del docente.
 
 Restricciones del docente:
 - Enfoque IB global (`ib_focus_mode`): {ib_focus_mode} ("BOTH" = AA + AI; "AA" = solo AA; "AI" = solo AI)
 - Dificultad base sugerida (`ib_level`): {default_ib_level} ("SL" Standard Level o "HL" Higher Level)
 - Límite máximo de hojas del estudiante (`max_student_pages`): {max_student_pages}
-- Valores permitidos para `graphic_mode`: {valid_graphics}
+- Valores permitidos para `graphic_mode`: {valid_graphics}{geometry_rule}
 
 REQUISITOS DE CALIDAD DEL BORRADOR:
 - Cada ejercicio DEBE incluir `draft_intro` (enunciado principal completo, claro, en español escolar con norma ISO 80000-1: espacio en miles y coma decimal, SIN etiquetas 'SECCIÓN A' ni puntajes).
 - Cada ejercicio DEBE incluir `draft_subparts` como lista de cadenas de texto con exactamente `num_subparts` incisos completos usando términos de instrucción oficiales del IB (*Calcula, Halla, Muestra que, Determina, Justifica, Explica, Completa, Traza*), sin revelar respuestas.
-- Incluye `source_reference` indicando de qué archivo/actividad original surge cada ejercicio.
+- Incluye `source_reference` indicando qué competencia/indicador o archivo original cubre cada ejercicio.
 
-CONTENIDO EXTRAÍDO DE LAS PRUEBAS SUBIDAS:
-{extracted_docs_text[:15000]}
+{source_section}
 
 Devuelve ÚNICAMENTE un objeto JSON válido con esta estructura:
 {{
@@ -1271,10 +1294,12 @@ def regenerate_single_wizard_exercise(
     *,
     api_key: str,
     exercise: WizardExercisePlan,
-    extracted_docs_text: str,
+    extracted_docs_text: str = "",
+    competencias_block: str = "",
     grado: str,
     lapso: str,
     nivel: str,
+    geometry_only: bool = False,
     planner_model: str | None = None,
     fallback_models: list[str] | None = None,
     http_post: Callable[..., Any] | None = None,
@@ -1291,24 +1316,29 @@ def regenerate_single_wizard_exercise(
     model_chain = _build_planner_model_chain(planner_model, fallback_models)
     g_desc = WIZARD_GRAPHIC_MODES.get(exercise.graphic_mode, exercise.graphic_mode)
     lvl_desc = "Higher Level (HL · reto profundo y no rutinario)" if exercise.ib_level == "HL" else "Standard Level (SL · estándar riguroso del grado)"
+    geo_note = "\n- RESTRICCIÓN ESTRICTA: El ejercicio debe pertenecer 100 % al eje de GEOMETRÍA." if geometry_only else ""
+    context_block = (
+        f"Extracto de los documentos fuente del docente:\n{extracted_docs_text[:7000]}"
+        if extracted_docs_text.strip()
+        else f"Competencias e indicadores del docente:\n{competencias_block[:6000]}"
+    )
 
     prompt = f"""Reescribe ÚNICAMENTE el Ejercicio {exercise.number} ({grado}, {lapso}, modalidad {nivel}) aplicando exactamente estos parámetros del docente:
-- Tema / título: {exercise.topic or "Según los documentos cargados"}
-- Origen: {exercise.source_reference or "Documentos fuente"}
+- Tema / título: {exercise.topic or "Según las competencias o documentos indicados"}
+- Origen: {exercise.source_reference or "Competencias seleccionadas / Documentos fuente"}
 - Enfoque IB obligatorio: {exercise.section_ib}
 - Dificultad IB obligatoria: {lvl_desc}
 - Cantidad exacta de incisos (`draft_subparts`): {exercise.num_subparts}
 - Tipo de gráfico deseado: {g_desc}
 - Detalle gráfico solicitado: {exercise.graphic_notes or "Ninguno adicional"}
 - Incluir tabla: {"Sí" if exercise.include_table else "No"}
-- Directrices adicionales del docente: {exercise.custom_notes or "Ninguna adicional"}
+- Directrices adicionales del docente: {exercise.custom_notes or "Ninguna adicional"}{geo_note}
 
 Borrador anterior (si existe):
 - Enunciado anterior: {exercise.draft_intro or "(vacío)"}
 - Incisos anteriores: {exercise.draft_subparts}
 
-Extracto de los documentos fuente del docente:
-{extracted_docs_text[:8000]}
+{context_block}
 
 Devuelve ÚNICAMENTE un objeto JSON válido con estas claves:
 {{

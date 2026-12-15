@@ -584,6 +584,68 @@ class TestFase4QAAgentsAndPipeline(unittest.TestCase):
         self.assertTrue(comp["compile_report"]["page_compaction_applied"])
         self.assertEqual(comp["compile_report"]["max_student_pages"], 1)
 
+    def test_modo_desde_competencias_sin_archivo_y_solo_geometria(self):
+        # 1. Filtrado estricto de competencias Solo Geometría en app.py
+        import test_fase1
+
+        ns = test_fase1.load_app_symbols()
+        banco = json.loads((ROOT / "banco_competencias_matematicas.json").read_text(encoding="utf-8"))
+        for grado in ("1er Grado", "4to Grado", "5to Grado", "6to Grado"):
+            geo_sel = ns["select_competencias_for_prompt"](banco[grado], "I Lapso", geometry_only=True)
+            self.assertGreater(len(geo_sel), 0, f"{grado} debe tener competencias de Geometría")
+            self.assertTrue(
+                all(ns["_norm_text"](c.get("categoria", "")).startswith("geometria") for c in geo_sel),
+                f"{grado} devolvió categorías no geométricas con geometry_only=True",
+            )
+
+        # 2. propose_wizard_blueprint funciona SIN archivo (extracted_docs_text="") usando solo competencias + Solo Geometría
+        captured_user_prompts: list[str] = []
+
+        def fake_geo_post(url, headers=None, **req_kwargs):
+            captured_user_prompts.append(str(req_kwargs["json"]["messages"][-1]["content"]))
+            reply = {
+                "ib_focus_mode": "BOTH",
+                "max_student_pages": 3,
+                "exercises": [
+                    {
+                        "number": 1,
+                        "topic": "Ángulos y escuadras",
+                        "source_reference": "Competencia Geometría · Trazado con escuadras",
+                        "section_ib": "AA",
+                        "ib_level": "SL",
+                        "num_subparts": 2,
+                        "draft_intro": "Observa la recta r y el punto P en el plano.",
+                        "draft_subparts": [
+                            "Traza una recta paralela a r que pase por P.",
+                            "Justifica por qué los ángulos correspondientes son iguales.",
+                        ],
+                        "graphic_mode": "draw_angle_or_lines",
+                    }
+                ],
+            }
+            return _DummyHTTPResponse(200, {"model": "anthropic/claude-sonnet-5.5", "choices": [{"message": {"content": json.dumps(reply)}}]})
+
+        bp_geo = propose_wizard_blueprint(
+            api_key="fake-key",
+            extracted_docs_text="",
+            competencias_block="- [Geometría] Traza rectas paralelas y perpendiculares usando escuadras.",
+            grado="4to Grado",
+            lapso="II Lapso",
+            nivel="R",
+            num_exercises=1,
+            ib_focus_mode="BOTH",
+            default_ib_level="SL",
+            max_student_pages=3,
+            geometry_only=True,
+            planner_model="anthropic/claude-sonnet-5.5",
+            http_post=fake_geo_post,
+        )
+        self.assertEqual(bp_geo.planner_error, "")
+        self.assertEqual(len(bp_geo.exercises), 1)
+        self.assertEqual(bp_geo.exercises[0].graphic_mode, "draw_angle_or_lines")
+        self.assertIn("SOLO GEOMETRÍA", captured_user_prompts[0])
+        self.assertIn("DISEÑO DESDE CERO SIN ARCHIVO PREVIO", captured_user_prompts[0])
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

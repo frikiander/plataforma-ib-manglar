@@ -249,12 +249,18 @@ def _norm_text(value) -> str:
     return unicodedata.normalize("NFD", str(value)).encode("ascii", "ignore").decode("ascii").lower()
 
 
-def select_competencias_for_prompt(comps: list, lapso_sel: str) -> list:
+def select_competencias_for_prompt(comps: list, lapso_sel: str, geometry_only: bool = False) -> list:
     """
     Filtra el banco del grado por lapso cuando existen competencias etiquetadas con ese lapso,
     incluyendo siempre las transversales (lapso == "") y las categorías RUTINAS y Geometría.
-    Si el grado no tiene etiquetas para ese lapso, devuelve el banco completo del grado.
+    Si `geometry_only=True`, devuelve exclusivamente competencias de categoría Geometría.
     """
+    if geometry_only:
+        geo_comps = [c for c in comps if _norm_text(c.get("categoria", "")).startswith("geometria")]
+        if any(c.get("lapso") == lapso_sel for c in geo_comps):
+            return [c for c in geo_comps if c.get("lapso") in (lapso_sel, "")]
+        return geo_comps
+
     if not any(c.get("lapso") == lapso_sel for c in comps):
         return list(comps)
     selected = []
@@ -780,69 +786,114 @@ with col_left:
     section_heading(
         "upload",
         "1",
-        "Instrumentos Originales del Docente (1 a 3 archivos)",
-        "Carga uno, dos o hasta tres archivos PDF o Word (.docx) para auditar, integrar y transformar en una sola prueba IB.",
+        "Origen de la Evaluación",
+        "Elige si deseas transformar pruebas/guías existentes (1 a 3 archivos) o diseñar la evaluación desde cero a partir de competencias e indicadores.",
     )
-    uploaded_files_raw = st.file_uploader(
-        "Archivos de pruebas o guías originales (máximo 3)",
-        type=["pdf", "docx"],
-        accept_multiple_files=True,
+    source_origin = st.radio(
+        "Origen de la evaluación",
+        options=[
+            "Desde archivo(s) PDF / Word (1 a 3)",
+            "Desde Competencias e Indicadores (sin archivo)",
+        ],
+        horizontal=True,
         label_visibility="collapsed",
     )
+    from_competencies_only = source_origin == "Desde Competencias e Indicadores (sin archivo)"
 
-    uploaded_files = list(uploaded_files_raw or [])
-    if len(uploaded_files) > 3:
-        st.warning(
-            f"Cargaste {len(uploaded_files)} archivos. El límite máximo es de 3 documentos; se procesarán únicamente los primeros 3.",
-            icon=":material/warning:",
+    uploaded_files = []
+    if not from_competencies_only:
+        uploaded_files_raw = st.file_uploader(
+            "Archivos de pruebas o guías originales (máximo 3)",
+            type=["pdf", "docx"],
+            accept_multiple_files=True,
+            label_visibility="collapsed",
         )
-        uploaded_files = uploaded_files[:3]
 
-    if uploaded_files:
-        file_sig = "|".join(f"{f.name}_{f.size}" for f in uploaded_files)
-        if st.session_state.last_file_sig != file_sig:
-            with st.spinner(f"Extrayendo texto y estructura de {len(uploaded_files)} documento(s)..."):
-                combined_txt, names_list = extract_multiple_files_text(uploaded_files)
-                st.session_state.extracted_pdf_text = combined_txt
-                st.session_state.source_filenames = names_list
-                st.session_state.last_file_sig = file_sig
-        st.caption(
-            "Documentos activos: "
-            + " · ".join(f"{idx}. `{nm}`" for idx, nm in enumerate(st.session_state.source_filenames, start=1))
-        )
-        with st.expander("Inspeccionar texto extraído consolidado", expanded=False, icon=":material/description:"):
-            st.text_area(
-                "Texto extraído",
-                value=st.session_state.extracted_pdf_text,
-                height=180,
-                label_visibility="collapsed",
+        uploaded_files = list(uploaded_files_raw or [])
+        if len(uploaded_files) > 3:
+            st.warning(
+                f"Cargaste {len(uploaded_files)} archivos. El límite máximo es de 3 documentos; se procesarán únicamente los primeros 3.",
+                icon=":material/warning:",
             )
+            uploaded_files = uploaded_files[:3]
+
+        if uploaded_files:
+            file_sig = "|".join(f"{f.name}_{f.size}" for f in uploaded_files)
+            if st.session_state.last_file_sig != file_sig:
+                with st.spinner(f"Extrayendo texto y estructura de {len(uploaded_files)} documento(s)..."):
+                    combined_txt, names_list = extract_multiple_files_text(uploaded_files)
+                    st.session_state.extracted_pdf_text = combined_txt
+                    st.session_state.source_filenames = names_list
+                    st.session_state.last_file_sig = file_sig
+            st.caption(
+                "Documentos activos: "
+                + " · ".join(f"{idx}. `{nm}`" for idx, nm in enumerate(st.session_state.source_filenames, start=1))
+            )
+            with st.expander("Inspeccionar texto extraído consolidado", expanded=False, icon=":material/description:"):
+                st.text_area(
+                    "Texto extraído",
+                    value=st.session_state.extracted_pdf_text,
+                    height=180,
+                    label_visibility="collapsed",
+                )
+    else:
+        st.info(
+            "Modo creación desde cero activo: selecciona en el Paso 2 las competencias e indicadores oficiales "
+            "(o descríbelos manualmente) para construir la evaluación IB completa sin necesidad de subir un archivo.",
+            icon=":material/school:",
+        )
 
     st.write("")
     section_heading(
         "layers",
         "2",
-        f"Alineación Curricular y Modo de Diseño ({grado_sel})",
-        "Selecciona competencias específicas y elige entre Generación Directa o el Asistente Paso a Paso a medida.",
+        f"Competencias, Enfoque Temático y Modo de Diseño ({grado_sel})",
+        "Filtra por Geometría si lo deseas, selecciona competencias/indicadores y elige Generación Directa o Wizard Paso a Paso.",
+    )
+
+    geometry_only = st.toggle(
+        "Prueba exclusiva de Geometría (Solo Geometría)",
+        value=False,
+        help="Filtra el banco oficial a la categoría Geometría y garantiza que el 100 % de los ejercicios evalúen contenidos geométricos con diagramas técnicos a 300 DPI.",
     )
 
     comps_grado = banco_data.get(grado_sel, [])
+    comps_disponibles = (
+        [c for c in comps_grado if _norm_text(c.get("categoria", "")).startswith("geometria")]
+        if geometry_only
+        else comps_grado
+    )
     comp_options = [
         f"[{c['categoria']}] {c['competencia']} (Indicadores: {'; '.join(c['indicadores'])})"
-        for c in comps_grado
+        for c in comps_disponibles
     ]
 
+    if geometry_only:
+        st.caption(f"Filtro activo: mostrando {len(comps_disponibles)} competencia(s) oficial(es) de Geometría para {grado_sel}.")
+
     selected_comps = st.multiselect(
-        f"Competencias oficiales de {grado_sel}",
+        f"Competencias e indicadores oficiales de {grado_sel}" + (" · Solo Geometría" if geometry_only else ""),
         options=comp_options,
         default=[],
-        placeholder="Cruce automático con todo el banco del grado...",
+        placeholder=(
+            "Todas las competencias de Geometría del grado..."
+            if geometry_only
+            else ("Selecciona una o varias competencias e indicadores..." if from_competencies_only else "Cruce automático con todo el banco del grado...")
+        ),
     )
 
     manual_comps = st.text_area(
-        "Directrices pedagógicas globales (opcional)",
-        placeholder="Ej: Integrar los problemas de decimales del archivo 1 con geometría del archivo 2...",
-        height=72,
+        (
+            "Competencias, indicadores o temas adicionales (escribe libremente o complementa la selección)"
+            if from_competencies_only
+            else "Directrices pedagógicas globales (opcional)"
+        ),
+        placeholder=(
+            "Ej: Clasificación de ángulos agudos, rectos y obtusos; trazado de rectas paralelas y perpendiculares con escuadras; cálculo de perímetro de polígonos."
+            if geometry_only or from_competencies_only
+            else "Ej: Integrar los problemas de decimales del archivo 1 con geometría del archivo 2..."
+        ),
+        height=82 if from_competencies_only else 72,
     )
 
     design_mode = st.radio(
@@ -851,13 +902,28 @@ with col_left:
         horizontal=True,
     )
 
-    has_source_docs = bool(uploaded_files or st.session_state.extracted_pdf_text)
+    def _get_effective_competencias_block() -> str:
+        if selected_comps:
+            base_block = "\n".join(f"- {item}" for item in selected_comps)
+        else:
+            comps_filtradas = select_competencias_for_prompt(comps_grado, lapso_sel, geometry_only=geometry_only)
+            base_block = format_competencias_compact(comps_filtradas)
+        if manual_comps.strip():
+            return f"{base_block}\n\nCOMPETENCIAS / INDICADORES / DIRECTRICES ADICIONALES DEL DOCENTE:\n{manual_comps.strip()}"
+        return base_block
+
+    has_source_docs = (
+        bool(selected_comps or manual_comps.strip() or geometry_only)
+        if from_competencies_only
+        else bool(uploaded_files or st.session_state.extracted_pdf_text)
+    )
+    active_docs_text = "" if from_competencies_only else st.session_state.extracted_pdf_text
 
     def _build_base_user_prompt(extra_blueprint_block: str = "", max_pages_target: int | None = None) -> str:
         if selected_comps:
             competencias_block = "\n".join(f"- {item}" for item in selected_comps)
         else:
-            comps_filtradas = select_competencias_for_prompt(comps_grado, lapso_sel)
+            comps_filtradas = select_competencias_for_prompt(comps_grado, lapso_sel, geometry_only=geometry_only)
             competencias_block = format_competencias_compact(comps_filtradas)
 
         nivel_etiqueta = NIVEL_ETIQUETAS.get(nivel_sel, "R")
@@ -866,38 +932,67 @@ with col_left:
             if max_pages_target
             else ""
         )
-        docs_count = max(1, len(st.session_state.source_filenames))
-        multi_note = (
-            f"Se cargaron {docs_count} documentos fuente ({', '.join(st.session_state.source_filenames)}). "
-            "Integra y sintetiza sus contenidos en una única prueba mensual IB coherente sin redundancias.\n"
-            if docs_count > 1
+        geo_rule_block = (
+            "\nRESTRICCIÓN TEMÁTICA OBLIGATORIA — PRUEBA EXCLUSIVA DE GEOMETRÍA:\n"
+            "- El 100 % de los ejercicios e incisos DEBEN evaluar exclusivamente contenidos de GEOMETRÍA acordes al grado "
+            "(rectas, semirrectas, segmentos, paralelas y perpendiculares con escuadras, ángulos, polígonos, triángulos, "
+            "cuadriláteros, circunferencia, perímetro, área, simetría o plano geométrico).\n"
+            "- PROHIBIDO incluir ejercicios de aritmética pura sin propósito geométrico.\n"
+            "- Prioriza diagramas geométricos técnicos a 300 DPI (`draw_polygon_dimensioned`, `draw_angle_or_lines` con `exact_scale=True` "
+            "para trazado/medición con regla, transportador o escuadras, o ilustraciones geométricas en `svg`).\n"
+            "- Incluye en `nota_instruccion` los instrumentos geométricos necesarios (lápiz, regla, escuadras y/o transportador).\n"
+            if geometry_only
             else ""
         )
         blueprint_section = f"\n{extra_blueprint_block}\n" if extra_blueprint_block else ""
+
+        if from_competencies_only:
+            origin_section = (
+                "ORIGEN DE LA EVALUACIÓN: DISEÑO INÉDITO DESDE COMPETENCIAS E INDICADORES (SIN ARCHIVO PREVIO).\n"
+                "Crea una evaluación mensual original, coherente y progresiva estilo IB que evalúe de forma profunda "
+                "y equilibrada las competencias e indicadores listados arriba."
+            )
+            audit_instruction = (
+                "1. `auditoria_md` con el Diseño y Justificación Curricular IB (tabla de alineación con las competencias/indicadores elegidos, "
+                "justificación del rigor cognitivo AA/AI, cumplimiento ISO 80000-1 y subsección de Control de Unicidad y Soluciones Múltiples)."
+            )
+        else:
+            docs_count = max(1, len(st.session_state.source_filenames))
+            multi_note = (
+                f"Se cargaron {docs_count} documentos fuente ({', '.join(st.session_state.source_filenames)}). "
+                "Integra y sintetiza sus contenidos en una única prueba mensual IB coherente sin redundancias.\n"
+                if docs_count > 1
+                else ""
+            )
+            origin_section = (
+                f"{multi_note}CONTENIDO EXTRAÍDO DE LOS DOCUMENTOS SUBIDOS (CONVERTIR OBLIGATORIAMENTE AL FORMATO MENSUAL IB UNIFICADO):\n"
+                f"{active_docs_text}"
+            )
+            audit_instruction = (
+                "1. `auditoria_md` con la Auditoría Crítica completa (tabla de validación curricular + 3 pilares + subsección de Control de Unicidad y Soluciones Múltiples)."
+            )
+
         return f"""CONTEXTO PEDAGÓGICO Y CURRICULAR PARA EL REDISEÑO IB:
 - Institución: Colegio Integral El Manglar
-- Materia: Matemáticas
+- Materia: {"Geometría (Matemáticas)" if geometry_only else "Matemáticas"}
 - Grado seleccionado (`grado`): "{grado_sel}"
 - Lapso (`lapso`): "{lapso_sel}"
 - Modalidad / Nivel (`nivel`): "{nivel_etiqueta}" (descripción: {nivel_sel})
 - Título del documento (`titulo`): "{titulo_examen}"
-{pages_line}
-{multi_note}{blueprint_section}
-BANCO OFICIAL DE COMPETENCIAS E INDICADORES DE {grado_sel.upper()} PARA VALIDAR Y CRUZAR:
+{pages_line}{geo_rule_block}{blueprint_section}
+BANCO OFICIAL DE COMPETENCIAS E INDICADORES DE {grado_sel.upper()} A EVALUAR:
 {competencias_block}
 
 INDICACIONES O COMPETENCIAS MANUALES ADICIONALES DEL DOCENTE:
-{manual_comps if manual_comps.strip() else "Cruzar automáticamente todas las actividades de los documentos subidos con el Banco de Competencias de " + grado_sel + "."}
+{manual_comps if manual_comps.strip() else "Evaluar y cruzar de forma equilibrada las competencias oficiales indicadas para " + grado_sel + "."}
 
 {MANGLAR_FEW_SHOT_EXAMPLES}
 
-CONTENIDO EXTRAÍDO DE LOS DOCUMENTOS SUBIDOS (CONVERTIR OBLIGATORIAMENTE AL FORMATO MENSUAL IB UNIFICADO):
-{st.session_state.extracted_pdf_text}
+{origin_section}
 
 INSTRUCCIÓN DE EJECUCIÓN FORMAL:
-Aunque los documentos de origen sean guías semanales o ya tengan incisos y cuadrículas, SIEMPRE debes auditarlos y transformarlos en un Examen Mensual Estilo IB unificado.
 Devuelve ÚNICAMENTE el objeto JSON válido de `ExamDocumentSpec` que incluya:
-1. `auditoria_md` con la Auditoría Crítica completa (tabla de validación curricular + 3 pilares + subsección de Control de Unicidad y Soluciones Múltiples).
+{audit_instruction}
 2. `verification_python_code` con sentencias `assert` exactas (`Fraction`, `Decimal` y/o `sympy`) que comprueben todos los resultados numéricos antes de compilar.
 3. `exercises` respetando exactamente el enfoque (`"AA"` / `"AI"`), dificultad (`"SL"` / `"HL"`), cantidad de incisos, gráficos a 300 DPI sin spoilers y contrato estricto `SOLUCION_UNICA` / `MULTIPLES_SOLUCIONES`.
 4. `max_student_pages`: {max_pages_target if max_pages_target else "null"}.
@@ -909,7 +1004,12 @@ Devuelve ÚNICAMENTE el objeto JSON válido de `ExamDocumentSpec` que incluya:
         if not active_key:
             st.error("No se encontró una clave `OPENROUTER_API_KEY`. Desbloquea los ajustes técnicos en la barra lateral para ingresarla.")
             return
-        src_label = " + ".join(st.session_state.source_filenames) if st.session_state.source_filenames else titulo_examen
+        if from_competencies_only:
+            src_label = f"Desde Competencias ({'Solo Geometría' if geometry_only else grado_sel})"
+        else:
+            src_label = " + ".join(st.session_state.source_filenames) if st.session_state.source_filenames else titulo_examen
+            if geometry_only:
+                src_label = f"Solo Geometría · {src_label}"
         if label_prefix:
             src_label = f"{label_prefix} · {src_label}"
         with st.status("Iniciando arquitectura de verificación formal IB (4 etapas)...", expanded=True) as status_box:
@@ -946,8 +1046,13 @@ Devuelve ÚNICAMENTE el objeto JSON válido de `ExamDocumentSpec` que incluya:
         st.write("")
         col_btn1, col_btn2 = st.columns([2.2, 1])
         with col_btn1:
+            gen_btn_label = (
+                "Generar Examen de Geometría IB (.DOCX)"
+                if geometry_only
+                else ("Generar Examen IB desde Competencias (.DOCX)" if from_competencies_only else "Auditar y Generar Examen IB (.DOCX)")
+            )
             generate_clicked = st.button(
-                "Auditar y Generar Examen IB (.DOCX)",
+                gen_btn_label,
                 icon=":material/auto_awesome:",
                 type="primary",
                 use_container_width=True,
@@ -1019,8 +1124,13 @@ Devuelve ÚNICAMENTE el objeto JSON válido de `ExamDocumentSpec` que incluya:
             )
             w_base_lvl_code = "HL" if "HL" in w_base_lvl else "SL"
 
+            propose_btn_label = (
+                "Proponer ejercicios de Geometría"
+                if geometry_only
+                else ("Proponer ejercicios desde competencias" if from_competencies_only else "Analizar documentos y sugerir ejercicios")
+            )
             if st.button(
-                "Analizar documentos y sugerir ejercicios",
+                propose_btn_label,
                 icon=":material/auto_fix_high:",
                 type="primary",
                 use_container_width=True,
@@ -1030,10 +1140,11 @@ Devuelve ÚNICAMENTE el objeto JSON válido de `ExamDocumentSpec` que incluya:
                 if not active_key:
                     st.error("Configura primero la clave `OPENROUTER_API_KEY` en ajustes técnicos.")
                 else:
-                    with st.spinner("Leyendo documentos fuente y redactando propuesta de ejercicios con enunciados e incisos..."):
+                    with st.spinner("Redactando propuesta de ejercicios con enunciados e incisos..."):
                         suggested_bp = propose_wizard_blueprint(
                             api_key=active_key,
-                            extracted_docs_text=st.session_state.extracted_pdf_text,
+                            extracted_docs_text=active_docs_text,
+                            competencias_block=_get_effective_competencias_block(),
                             grado=grado_sel,
                             lapso=lapso_sel,
                             nivel=NIVEL_ETIQUETAS.get(nivel_sel, "R"),
@@ -1041,6 +1152,7 @@ Devuelve ÚNICAMENTE el objeto JSON válido de `ExamDocumentSpec` que incluya:
                             ib_focus_mode=w_focus_code,
                             default_ib_level=w_base_lvl_code,
                             max_student_pages=int(w_max_pages),
+                            geometry_only=geometry_only,
                             planner_model=model_slug,
                         )
                     st.session_state.wizard_blueprint = suggested_bp
@@ -1382,10 +1494,12 @@ with col_right:
                                 rewritten = regenerate_single_wizard_exercise(
                                     api_key=active_key,
                                     exercise=updated_ex,
-                                    extracted_docs_text=st.session_state.extracted_pdf_text,
+                                    extracted_docs_text=active_docs_text,
+                                    competencias_block=_get_effective_competencias_block(),
                                     grado=grado_sel,
                                     lapso=lapso_sel,
                                     nivel=NIVEL_ETIQUETAS.get(nivel_sel, "R"),
+                                    geometry_only=geometry_only,
                                     planner_model=model_slug,
                                 )
                             bp.exercises[ex_idx] = rewritten
@@ -1480,15 +1594,16 @@ with col_right:
 
         if res is None:
             st.info(
-                "Carga uno o hasta tres instrumentos en el panel izquierdo y presiona **Auditar y Generar Examen IB (.DOCX)**, "
-                "o recupera un examen previo desde **Historial de exámenes** en la barra lateral.",
+                "Carga entre 1 y 3 archivos o cambia a **Desde Competencias e Indicadores (sin archivo)** en el panel izquierdo "
+                "(con opción de **Solo Geometría**), o recupera un examen previo desde **Historial de exámenes** en la barra lateral.",
                 icon=":material/info:",
             )
         else:
             if res["success"]:
                 eff_grade = (active_spec.grado if active_spec else grado_sel).upper().replace(" ", "_")
                 eff_nivel = (active_spec.nivel if active_spec else NIVEL_ETIQUETAS.get(nivel_sel, "R")).replace(" ", "_")
-                download_filename = f"MENSUAL_MATEMATICAS_{eff_grade}_{eff_nivel}_IB.docx"
+                area_tag = "GEOMETRIA" if geometry_only else "MATEMATICAS"
+                download_filename = f"MENSUAL_{area_tag}_{eff_grade}_{eff_nivel}_IB.docx"
 
                 col_dl1, col_dl2 = st.columns([1.6, 1])
                 with col_dl1:
